@@ -5,7 +5,7 @@ from mathutils import Vector
 import numpy as np
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
-GAME=ROOT/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Athletics'
+GAME=ROOT/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Athletics'
 PRE=ROOT/'Previews/Survey/Athletics'
 cs=(GAME.parents[2]/'Scripts/World/CampusAthletics.cs').read_text('utf-8-sig')
 plots=[('Track400',284,488,102,165),('Track400',513,488,102,165),('WestPitch',-476,90,74,112),

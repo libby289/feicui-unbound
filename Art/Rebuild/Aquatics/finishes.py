@@ -6,7 +6,7 @@ import bpy
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-GAME = HERE.parents[2]/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Aquatics'
+GAME = HERE.parents[2]/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Aquatics'
 sys.path.insert(0, str(HERE.parent/'Roads'))
 import road_assets as urp
 
@@ -76,7 +76,7 @@ def preview_water(m, surface):
     bed = (1-fill[...,None])*[.071,.264,.22]+fill[...,None]*[.024,.123,.1]
     seams = ((p*4)%1<.085)|((q*4)%1<.085)
     colour = bed*(1-ink*.25-seams*.12)[...,None]*(.86+.035*np.sin(.8*q))[...,None]
-    tmp = HERE.parents[2]/'FeicuiCampus/Logs/FrogPass/Aquatics325191847'
+    tmp = HERE.parents[2]/'FeicuiUnbound/Logs/FrogPass/Aquatics325191847'
     tmp.mkdir(parents=True,exist_ok=True)
     image_path = tmp/'EastPoolPreview.png'
     image_path.write_bytes(urp.png_rgb(255*colour))

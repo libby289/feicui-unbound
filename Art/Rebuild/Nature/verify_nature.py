@@ -69,7 +69,7 @@ def verify(directory):
 
 if __name__ == '__main__':
     base = Path(__file__).resolve().parent.parents[2]
-    default = base / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Nature'
+    default = base / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Nature'
     ap = argparse.ArgumentParser()
     ap.add_argument('directory', type=Path, nargs='?', default=default)
     verify(ap.parse_args().directory)

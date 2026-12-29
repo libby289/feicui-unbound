@@ -4,7 +4,7 @@ from uuid import NAMESPACE_URL, uuid5
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
-OUT = PROJECT / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Metro'
+OUT = PROJECT / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Metro'
 FINISHES = {
     'slate': '414F58', 'granite': 'ABB1AF', 'sand': 'D0CBBE', 'grip': 'DCAB43',
     'ink': '172932', 'steel': '99A9B0', 'bright': 'D6DEDE', 'pearl': 'E1E3DC',

@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import defaultdict
 from mathutils import Vector
 HERE=Path(__file__).resolve().parent
-DEST=HERE.parents[2]/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Site'
+DEST=HERE.parents[2]/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Site'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.preferences.filepaths.save_version=0
 scene=bpy.context.scene

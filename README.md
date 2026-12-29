@@ -1,10 +1,14 @@
-# Feicui Campus · 翡翠湖漫游
+# Feicui Unbound · 翡翠湖：自由之境
 
-使用 Unity **6000.6.11f1** 打开 `FeicuiCampus/`。主场景位于 `FeicuiCampus/Assets/FeicuiCampus/Scenes/FeicuiCampus.unity`。
+使用 Unity **6000.6.11f1** 打开 `FeicuiUnbound/`。主场景位于 `FeicuiUnbound/Assets/FeicuiUnbound/Scenes/FeicuiUnbound.unity`。
+
+从旧版升级时，Windows 游戏首次启动会从同一用户的 Feicui Campus 存档复制校园节进度。已有新存档时优先读取新进度，旧存档保持不变。Unity 编辑器和独立游戏分别迁移。
+
+美术生成脚本中用于生成 Unity 资源 GUID 的旧名称需要保留。更改这些固定字符串会让重新生成的资源失去原有引用。
 
 | 目录 | 内容 |
 | --- | --- |
-| `FeicuiCampus/` | Unity 工程、脚本、场景和游戏资源 |
+| `FeicuiUnbound/` | Unity 工程、脚本、场景和游戏资源 |
 | `Art/VELA_GT/` | VELA GT 的 Blender 源文件，带车门和车轮绑定的文件为 `VELA_GT_Rigged.blend` |
 | `Art/Rebuild/` | 本轮校园重建的可编辑 Blender 源文件和导出脚本 |
 | [References/](References/) | 建模脚本共享的地表三角面和湖岸植物分布 |
@@ -14,7 +18,7 @@
 | `Previews/P1Fix/` | 平民复原、起落架断言稳定与玻璃破碎音接入的验证截图与日志 |
 | `Previews/Rebuild/` | 角色、建筑、室内、地标、道路和载具预览 |
 | `Scripts/` | 本地构建脚本 |
-| `Builds/FeicuiCampus/Windows/` | 最近一次成功的 Windows 游戏包 |
+| `Builds/FeicuiUnbound/Windows/` | 最近一次成功的 Windows 游戏包 |
 
 ## 北门战机与可破坏场景
 
@@ -28,13 +32,13 @@
 
 ## 真实环境音效（CC0）
 
-2026-12-21 起，武器/引擎/破坏/环境音在原有程序合成之外叠加了 17 段 Freesound CC0 真实录音：炮弹与核爆、重型火炮与火箭发射、建筑倒塌与碎石、战机座舱/涡扇/加力、V8 怠速与轰油门、校园人群与树叶风噪。真实录音统一转码为 48 kHz/16bit 单声道、按 -18 LUFS 归一化，放在 `FeicuiCampus/Assets/FeicuiCampus/Resources/Audio/Real/`；运行时由 `Scripts/Combat/CampusRealAudio.cs` 加载，缺失任一文件时自动回退到原合成层，不影响玩法。引擎按油门/转速在怠速与轰油门录音间交叉淡入，爆炸用两段真实录音交替避免连发重复。来源与许可逐条登记在 [ThirdPartyAssets.txt](FeicuiCampus/Assets/FeicuiCampus/ThirdPartyAssets.txt)。
+2026-12-21 起，武器/引擎/破坏/环境音在原有程序合成之外叠加了 17 段 Freesound CC0 真实录音：炮弹与核爆、重型火炮与火箭发射、建筑倒塌与碎石、战机座舱/涡扇/加力、V8 怠速与轰油门、校园人群与树叶风噪。真实录音统一转码为 48 kHz/16bit 单声道、按 -18 LUFS 归一化，放在 `FeicuiUnbound/Assets/FeicuiUnbound/Resources/Audio/Real/`；运行时由 `Scripts/Combat/CampusRealAudio.cs` 加载，缺失任一文件时自动回退到原合成层，不影响玩法。引擎按油门/转速在怠速与轰油门录音间交叉淡入，爆炸用两段真实录音交替避免连发重复。来源与许可逐条登记在 [ThirdPartyAssets.txt](FeicuiUnbound/Assets/FeicuiUnbound/ThirdPartyAssets.txt)。
 
 ## 双子楼通道与实时光影
 
 从北门方向到达翡翠科教楼，沿“教学区”箭头走过北连廊、露天中庭、南连廊和广场，就能到 11、12 号教学楼之间。直行不切场景，向南时右手边的玻璃侧门可以进入科教楼。放大地图 `M` 可见贯通的步道和单独的入口标记。[实机画面与测试](Previews/Cinema/) · [模型和通行尺寸](Art/Rebuild/Signature/README.md)
 
-非飞行状态下，`B` 在午后、蓝调和夜间切换。高画质增加逆光空气散射、傍晚及夜间湿地面反射、玻璃窗投影和角色、植被透光表现。2026-12-20 起追加零成本画质升级：更强接触阴影（SSAO）、北门/科教楼等 8 处实时反射探针（随 `B` 切时段重渲）、4K 天空 HDRI、白平衡/分离色调/胶片颗粒/镜头光晕后处理，以及北门与科教楼主立面的 2K PBR 贴图和北门门楼灯箱的时段联动；爆炸与建筑破坏也换成贴图化烟团/火球（Kenney CC0 粒子贴图）、多层冲击波与烟雾壳、地面焦痕和带物理碰撞的飞溅碎块，爆炸会按距离震屏（核爆最强），见 [VFX 截图](Previews/VfxUpgrade)；见 [P0 截图](Previews/QualityP0) 与 [实时画质说明](FeicuiCampus/Assets/FeicuiCampus/Scripts/World/Visual/README.md)。跑跳按移动速度、转向、起落阶段调整步幅、手臂和身体重心。`F6` 可切换到均衡档。[独立的 Blender 摄影场景](Art/Rebuild/Cinema/README.md)
+非飞行状态下，`B` 在午后、蓝调和夜间切换。高画质增加逆光空气散射、傍晚及夜间湿地面反射、玻璃窗投影和角色、植被透光表现。2026-12-20 起追加零成本画质升级：更强接触阴影（SSAO）、北门/科教楼等 8 处实时反射探针（随 `B` 切时段重渲）、4K 天空 HDRI、白平衡/分离色调/胶片颗粒/镜头光晕后处理，以及北门与科教楼主立面的 2K PBR 贴图和北门门楼灯箱的时段联动；爆炸与建筑破坏也换成贴图化烟团/火球（Kenney CC0 粒子贴图）、多层冲击波与烟雾壳、地面焦痕和带物理碰撞的飞溅碎块，爆炸会按距离震屏（核爆最强），见 [VFX 截图](Previews/VfxUpgrade)；见 [P0 截图](Previews/QualityP0) 与 [实时画质说明](FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/Visual/README.md)。跑跳按移动速度、转向、起落阶段调整步幅、手臂和身体重心。`F6` 可切换到均衡档。[独立的 Blender 摄影场景](Art/Rebuild/Cinema/README.md)
 
 室内采用自己的高度基准和防坠落范围，避免在地下室内场景中每帧重置角色。环翠路西门已按历史实景调整入口和分流设施，详见[校门资料](Art/Rebuild/Gates/README.md)。
 
@@ -62,6 +66,6 @@
 .\Scripts\Build-Windows.ps1 -VerifyLaunch
 ```
 
-脚本先构建到临时目录。构建与启动检查通过后，脚本替换 `Builds/FeicuiCampus/Windows/` 并清理上一份成品。运行游戏时打开该目录里的 `Feicui Campus.exe`，并将它与同目录的运行文件放在一起。构建和启动日志保存在 `FeicuiCampus/Logs/`。
+脚本先构建到临时目录。构建与启动检查通过后，脚本替换 `Builds/FeicuiUnbound/Windows/` 并清理上一份成品。运行游戏时打开该目录里的 `Feicui Unbound.exe`，并将它与同目录的运行文件放在一起。构建和启动日志保存在 `FeicuiUnbound/Logs/`。
 
 Git 跟踪 Unity 工程、美术源文件、[共享建模数据](References/README.md)、正式预览图和构建脚本。早期版本截图和临时测试图可归档到 `Previews/Archive/`。本地归档、`Temp/`、`Builds/`、Unity 缓存和日志由 `.gitignore` 排除。

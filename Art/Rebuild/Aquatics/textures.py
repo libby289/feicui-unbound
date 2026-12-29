@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 from palette import CHIPS, SIGNS
 
 HERE = Path(__file__).resolve().parent
-GAME = HERE.parents[2]/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Aquatics'
+GAME = HERE.parents[2]/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Aquatics'
 FONT = 'C:/Windows/Fonts/msyhbd.ttc'
 rng = np.random.default_rng(325191847)
 

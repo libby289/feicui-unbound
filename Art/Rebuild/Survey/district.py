@@ -39,4 +39,4 @@ for y in range(0,512,64):
         if x%256==0:
             pen.rectangle((x+5,y+39,x+58,y+53),'#a3a8a8');pen.line((x+5,y+40,x+58,y+40),'white',2)
             for u in range(x+5,x+58,6):pen.line((u,y+39,u,y+51),'#605e59')
-im.save(HERE.parents[2]/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Site/Neighborhood.png')
+im.save(HERE.parents[2]/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Site/Neighborhood.png')

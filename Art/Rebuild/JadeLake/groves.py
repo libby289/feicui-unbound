@@ -8,7 +8,7 @@ from mathutils import Vector
 
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
-ASSETS = HERE.parents[2] / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild'
+ASSETS = HERE.parents[2] / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild'
 DEST = ASSETS/'JadeLake'
 sys.path.insert(0,str(HERE.parent/'Nature'))
 from nature_mesh import Sculpture, vec, radial, UP

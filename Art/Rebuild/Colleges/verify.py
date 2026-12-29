@@ -7,7 +7,7 @@ sys.dont_write_bytecode=True
 here=Path(__file__).resolve().parent
 sys.path.insert(0,str(here.parent/'Site'))
 from fit_site import xyz, area, ORIGIN
-assets=here.parents[2]/'FeicuiCampus/Assets/FeicuiCampus'
+assets=here.parents[2]/'FeicuiUnbound/Assets/FeicuiUnbound'
 out=assets/'Resources/Rebuild/Colleges'
 source=(assets/'Scripts/World/CampusColleges.cs').read_text('utf8')
 doors=(assets/'Scripts/World/CampusCollegeDoor.cs').read_text('utf8')

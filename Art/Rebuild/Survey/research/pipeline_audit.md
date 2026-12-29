@@ -1,6 +1,6 @@
 # 翡翠湖校区 · 场景生成管线与真实感缺口审计（pipeline_audit）
 
-审计日期：2026-12-16　范围：只读审计 `FeicuiCampus/Assets/FeicuiCampus/Scripts/World/`、`Art/Rebuild/`、`Resources/Rebuild/` 与 `Previews/Survey/`；本文件是唯一产出。
+审计日期：2026-12-16　范围：只读审计 `FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/`、`Art/Rebuild/`、`Resources/Rebuild/` 与 `Previews/Survey/`；本文件是唯一产出。
 坐标约定：Unity X=东、Z=北、Y=高；Blender X=东、Y=北、Z=高（`Survey/README.md:5`）。1 Unity 单位 = 1 m。
 
 ---

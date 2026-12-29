@@ -8,7 +8,7 @@ import bpy
 from mathutils import Vector
 
 HERE = Path(__file__).resolve().parent
-DEST = HERE.parents[2] / "FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Architecture"
+DEST = HERE.parents[2] / "FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Architecture"
 SOURCE = HERE / "Gymnasium.blend"
 STAGE = HERE / "FCX_sport.fbx"
 MODEL = DEST / STAGE.name

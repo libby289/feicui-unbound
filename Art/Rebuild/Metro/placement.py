@@ -17,8 +17,8 @@ research=HERE.parent/'Survey/research'
 sys.path.insert(0,str(research))
 import survey_geo
 
-world=PROJECT/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World'
-coverage=json.loads((PROJECT/'FeicuiCampus/Logs/FrogPass/MetroStudy/coverage.json').read_text('utf8'))
+world=PROJECT/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World'
+coverage=json.loads((PROJECT/'FeicuiUnbound/Logs/FrogPass/MetroStudy/coverage.json').read_text('utf8'))
 source=(world/'CampusMetro.cs').read_text('utf8')
 shore=(world/'CampusOsmShoreline.cs').read_text('utf8')
 gates=(world/'CampusSitePlan.cs').read_text('utf8')

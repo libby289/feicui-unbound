@@ -6,8 +6,8 @@ import json
 import sys
 
 HERE = Path(__file__).resolve().parent
-GAME = HERE.parents[2] / 'FeicuiCampus'
-ASSETS = GAME / 'Assets/FeicuiCampus'
+GAME = HERE.parents[2] / 'FeicuiUnbound'
+ASSETS = GAME / 'Assets/FeicuiUnbound'
 DEST = ASSETS / 'Resources/Rebuild/JadeLake'
 CS = ASSETS / 'Scripts/World/CampusJadeLake.cs'
 SURVEY = HERE.parent / 'Survey'

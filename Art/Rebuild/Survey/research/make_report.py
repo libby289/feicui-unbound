@@ -49,7 +49,7 @@ w("脚本 `fetch_overpass.py`（可重跑，带 4 个镜像 × 6 次重试、JSO
 w("")
 w("```bash")
 w("# 例：建筑组（其余两组同格式）")
-w("curl -sS -m 300 -A \"FeicuiCampusResearch/1.0 (HFUT Feicui Lake campus reconstruction survey)\" \\")
+w("curl -sS -m 300 -A \"FeicuiUnboundResearch/1.0 (HFUT Feicui Lake campus reconstruction survey)\" \\")
 w("  -H \"Accept: application/json\" --data-urlencode 'data=[out:json][timeout:180];(nwr[\"building\"](31.760,117.185,31.783,117.215);nwr[\"building:part\"](...););out tags geom;' \\")
 w("  https://overpass-api.de/api/interpreter -o raw/buildings.json")
 w("python Art/Rebuild/Survey/research/fetch_overpass.py   # 一键重抓三组并合并")

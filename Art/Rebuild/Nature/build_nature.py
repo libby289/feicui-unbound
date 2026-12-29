@@ -12,7 +12,7 @@ from mathutils import Vector
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parents[2]
 PREVIEWS = ROOT / 'Previews' / 'Rebuild' / 'Nature'
-RESOURCES = ROOT / 'FeicuiCampus' / 'Assets' / 'FeicuiCampus' / 'Resources' / 'Rebuild' / 'Nature'
+RESOURCES = ROOT / 'FeicuiUnbound' / 'Assets' / 'FeicuiUnbound' / 'Resources' / 'Rebuild' / 'Nature'
 sys.path.insert(0, str(BASE))
 sys.dont_write_bytecode = True
 from black_swan import NECK_PIVOT, make_body, make_neck
@@ -212,7 +212,7 @@ def make_swan(output_dir, draft, skip_render):
 
 
 def make_vegetation(output_dir,draft,skip_render):
-    scene = scene_base('Willows and broadleaf trees · Feicui Campus',draft)
+    scene = scene_base('Willows and broadleaf trees · Feicui Unbound',draft)
     scene.render.resolution_x,scene.render.resolution_y = 1680, 1090
     hero = add_collection('Photo reference silhouettes · main view')
     alternate = add_collection('Alternate trees · hidden inspection meshes')

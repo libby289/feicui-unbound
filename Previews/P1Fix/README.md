@@ -1,6 +1,6 @@
 # P1 收尾修复验证（0.11.0）
 
-针对三项已知小问题的定点修复，Windows 包 2026-12-21 12:48 重建并切到 `Builds/FeicuiCampus/Windows/`。
+针对三项已知小问题的定点修复，Windows 包 2026-12-21 12:48 重建并切到 `Builds/FeicuiUnbound/Windows/`。
 
 ## 修复内容与断言
 

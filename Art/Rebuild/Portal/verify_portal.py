@@ -6,7 +6,7 @@ from mathutils.bvhtree import BVHTree
 import numpy as np
 
 root = Path(__file__).resolve().parents[3]
-assets = root/'FeicuiCampus/Assets/FeicuiCampus'
+assets = root/'FeicuiUnbound/Assets/FeicuiUnbound'
 folder = assets/'Resources/Rebuild/Portal'
 world = assets/'Scripts/World'
 source = (world/'CampusGateModels.cs').read_text('utf8').split('private static void BuildSouthGate')[0]

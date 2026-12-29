@@ -1,4 +1,4 @@
-# Feicui Campus Nature
+# Feicui Unbound Nature
 
 `Black_Swan.blend` contains the sculpted swan hull, layered folded and curled feathers, and a red bill with a band built into the bill mesh. The hull origin is the waterline. The head and neck are a separate mesh with a short pivot inspection animation on frames 1–90. `Campus_Vegetation.blend` contains two willows, two broadleaf trees, a clipped shrub and a reed clump. Toggle the alternate and LOD collections in the Outliner to inspect or edit them. Both Blend files pack their original atlases. The studio grounds and lights are for preview only.
 

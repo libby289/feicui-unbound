@@ -8,9 +8,9 @@
 
 ## 模型与绑定
 
-- [Blender 工程](../../Art/Rebuild/JadeJet/JadeJet.blend) 含曲面机身、双进气道、玻璃舱盖、座椅、仪表、翼面、尾翼、双喷口、起落架和机腹舱门。贴图为仓库相对路径。单独移动工程时需重新链接 [贴图目录](../../FeicuiCampus/Assets/FeicuiCampus/Resources/JadeJet/Textures/)。
+- [Blender 工程](../../Art/Rebuild/JadeJet/JadeJet.blend) 含曲面机身、双进气道、玻璃舱盖、座椅、仪表、翼面、尾翼、双喷口、起落架和机腹舱门。贴图为仓库相对路径。单独移动工程时需重新链接 [贴图目录](../../FeicuiUnbound/Assets/FeicuiUnbound/Resources/JadeJet/Textures/)。
 - [FBX 检查](../../Art/Rebuild/JadeJet/inspection.json) 统计了 23 个网格、72,284 个三角形和 10 个材质槽，未发现退化三角形或退化 UV。6 张 4096 × 4096 贴图分别提供底色、法线、金属度与光滑度、环境遮蔽、磨损和玻璃细节。实测在 Unity 中均已绑定，并带 13 级 mipmap。
-- [JadeJetRig](../../FeicuiCampus/Assets/FeicuiCampus/Scripts/Control/JadeJetRig.cs) 负责校准 FBX、登机点、座椅、视点、挂点、起落架与舵面。运行时检查到 10 个碰撞体和 3 盏灯。[JadeJetExhaust](../../FeicuiCampus/Assets/FeicuiCampus/Scripts/Control/JadeJetExhaust.cs) 根据油门和加力驱动双喷口火焰、热折射和烟迹。
+- [JadeJetRig](../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/Control/JadeJetRig.cs) 负责校准 FBX、登机点、座椅、视点、挂点、起落架与舵面。运行时检查到 10 个碰撞体和 3 盏灯。[JadeJetExhaust](../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/Control/JadeJetExhaust.cs) 根据油门和加力驱动双喷口火焰、热折射和烟迹。
 - [登机记录](Checks/jet.txt) 来自 Unity Play Mode。使用虚拟键盘验证登机、切换视角、离机、再次登机、起飞、加力、收轮和投放。分别检查左右挂点和冷却，返回停机位用程序复位，未进行人工着陆测试。仪表模型用于视觉展示，动态速度和高度在飞行界面显示。
 
 ## 建筑和火箭弹（二维分片）
@@ -50,7 +50,7 @@
 
 ## Windows 实测
 
-使用 [仓库构建脚本](../../Scripts/Build-Windows.ps1) 加 `-VerifyLaunch` 构建并验证启动。Unity 许可证服务返回过 404，构建和运行均成功。最新完整游戏包位于 `Builds/FeicuiCampus/Windows/`。关闭了本轮运行的编辑器和测试进程，未修改场景文件。
+使用 [仓库构建脚本](../../Scripts/Build-Windows.ps1) 加 `-VerifyLaunch` 构建并验证启动。Unity 许可证服务返回过 404，构建和运行均成功。最新完整游戏包位于 `Builds/FeicuiUnbound/Windows/`。关闭了本轮运行的编辑器和测试进程，未修改场景文件。
 
 [计时记录](Checks/windows.txt) 来自 RTX 4060 Laptop、D3D11、高画质的 Windows 游戏包。自动测试在植被、反射和灯光更新后以 1920 × 1080 离屏渲染主相机，逐段核对相机渲染次数与采样帧数相等。总计 1,321 帧，约 22 秒。测试在场景之间直接定位角色，使用游戏内虚拟按键驱动移动、油门及飞行，调用游戏接口切换载具和视角、发射火箭并复原。
 
@@ -75,4 +75,4 @@
 
 植被实例化、距离裁剪和反射范围调整后，在四段相同相机路径上，平均每帧绘制调用从 14,386 降至 5,577（出生点）、13,994 降至 5,457（向前移动）、4,288 降至 2,217（转向）、8,595 降至 2,991（湖边）。[优化前](Checks/before-frames.txt) 和 [优化后](Checks/after-frames.txt) 的编辑器运行负载不同，绘制调用的降幅不能换算成帧率提升。[编辑器驾驶和破坏测试](Checks/on-road.txt) 仍出现过 107.90 毫秒的单帧峰值。
 
-飞行和破坏分镜为 Unity Play Mode 主相机画面，部分镜头调整了位置、视角或播放速度。模型细节图为 Blender 摄影棚渲染。临时编辑器探针和对应元文件已移出 Assets，本地备份和原始检验记录保存在 `FeicuiCampus/Logs/ImpactQA-20261220-150411/`，不随游戏分发。
+飞行和破坏分镜为 Unity Play Mode 主相机画面，部分镜头调整了位置、视角或播放速度。模型细节图为 Blender 摄影棚渲染。临时编辑器探针和对应元文件已移出 Assets，本地备份和原始检验记录保存在 `FeicuiUnbound/Logs/ImpactQA-20261220-150411/`，不随游戏分发。

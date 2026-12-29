@@ -7,7 +7,7 @@ import random
 from PIL import Image, ImageDraw, ImageFont, ImageColor, ImageEnhance
 
 HERE = Path(__file__).resolve().parent
-TARGET = HERE.parents[2] / "FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Services"
+TARGET = HERE.parents[2] / "FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Services"
 FONTS = Path("C:/Windows/Fonts")
 SIZE = 2048
 paper = "#F6F1DC"

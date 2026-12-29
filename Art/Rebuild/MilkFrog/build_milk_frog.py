@@ -12,7 +12,7 @@ from mathutils import Matrix, Quaternion, Vector
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-ASSETS = REPO / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/MilkFrog'
+ASSETS = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/MilkFrog'
 PREVIEWS = REPO / 'Previews/Rebuild/MilkFrog'
 FPS = 30
 X, Z = Vector((1, 0, 0)), Vector((0, 0, 1))

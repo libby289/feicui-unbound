@@ -5,7 +5,7 @@ Inputs (all in this folder unless noted):
   raw/relations.json     relation member geometries for the same snapshot
   raw/old_ids_meta.json  current version/timestamp of the 227 features in the old extract
   ../../../Site/osm_feicui_reference.geojson   old extract (2026-12-09, 227 features)
-  ../../../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusLayout.cs  game's 39 buildings
+  ../../../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusLayout.cs  game's 39 buildings
 """
 import json
 import math

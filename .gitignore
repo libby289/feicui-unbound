@@ -8,23 +8,23 @@
 /Previews/Archive/
 
 # Unity-generated project data
-/FeicuiCampus/[Ll]ibrary/
-/FeicuiCampus/[Tt]emp/
-/FeicuiCampus/[Ll]ogs/
-/FeicuiCampus/[Oo]bj/
-/FeicuiCampus/[Uu]ser[Ss]ettings/
-/FeicuiCampus/[Mm]emoryCaptures/
-/FeicuiCampus/[Rr]ecordings/
-/FeicuiCampus/[Bb]uild/
-/FeicuiCampus/[Bb]uilds/
-/FeicuiCampus/sysinfo.txt
+/FeicuiUnbound/[Ll]ibrary/
+/FeicuiUnbound/[Tt]emp/
+/FeicuiUnbound/[Ll]ogs/
+/FeicuiUnbound/[Oo]bj/
+/FeicuiUnbound/[Uu]ser[Ss]ettings/
+/FeicuiUnbound/[Mm]emoryCaptures/
+/FeicuiUnbound/[Rr]ecordings/
+/FeicuiUnbound/[Bb]uild/
+/FeicuiUnbound/[Bb]uilds/
+/FeicuiUnbound/sysinfo.txt
 
 # Local IDE and Blender files
-/FeicuiCampus/.vs/
-/FeicuiCampus/.idea/
-/FeicuiCampus/*.csproj
-/FeicuiCampus/*.sln
-/FeicuiCampus/*.slnx
+/FeicuiUnbound/.vs/
+/FeicuiUnbound/.idea/
+/FeicuiUnbound/*.csproj
+/FeicuiUnbound/*.sln
+/FeicuiUnbound/*.slnx
 *.suo
 *.user
 *.blend[0-9]*

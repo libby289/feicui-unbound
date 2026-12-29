@@ -10,10 +10,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-GAME = ROOT / 'FeicuiCampus'
+GAME = ROOT / 'FeicuiUnbound'
 OUTPUT = ROOT / 'References/Littoral'
-WORLD = GAME / 'Assets/FeicuiCampus/Scripts/World'
-ASSETS = GAME / 'Assets/FeicuiCampus/Resources/Rebuild/Littoral'
+WORLD = GAME / 'Assets/FeicuiUnbound/Scripts/World'
+ASSETS = GAME / 'Assets/FeicuiUnbound/Resources/Rebuild/Littoral'
 sys.path.insert(0, str(ROOT / 'References/.packages'))
 sys.path.insert(0, str(HERE.parent / 'Site'))
 from shapely import LineString, Polygon, Point, box, union_all

@@ -21,9 +21,9 @@ from facade_materials import blender_materials, textures
 from facade_unity import fbx_meta, unity_surfaces
 
 ROOT = HERE.parents[2]
-PROJECT = ROOT / 'FeicuiCampus'
-DEST = PROJECT / 'Assets/FeicuiCampus/Resources/Rebuild/Architecture'
-LAYOUT = PROJECT / 'Assets/FeicuiCampus/Scripts/World/CampusLayout.cs'
+PROJECT = ROOT / 'FeicuiUnbound'
+DEST = PROJECT / 'Assets/FeicuiUnbound/Resources/Rebuild/Architecture'
+LAYOUT = PROJECT / 'Assets/FeicuiUnbound/Scripts/World/CampusLayout.cs'
 
 
 def options():
@@ -155,7 +155,7 @@ def main():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.preferences.filepaths.save_version = 0
     scene = bpy.context.scene
-    scene.name='Feicui Campus · exterior models'
+    scene.name='Feicui Unbound · exterior models'
     scene.unit_settings.system='METRIC'
     scene.unit_settings.length_unit='METERS'
     DEST.mkdir(parents=True,exist_ok=True)

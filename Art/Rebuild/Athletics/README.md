@@ -1,6 +1,6 @@
 # 翡翠湖校区体育区
 
-`FeicuiCampus.CampusAthletics.Build(parent)` 在校园根节点下调用一次。Unity 本地 X 东、Z 北、Y 高，单位米，地表基准 Y=0，父级应保持单位缩放。由主程序移除旧场地及外部旧篮球架。场馆、HUD、动态灯光和地面碰撞由外部处理。五套 FBX 通过 `.meta` 绑定 URP Lit 材质，配套 `*Solids.json` 随同模型加载为静态 BoxCollider，网和座椅用简化轮廓。
+`FeicuiUnbound.CampusAthletics.Build(parent)` 在校园根节点下调用一次。Unity 本地 X 东、Z 北、Y 高，单位米，地表基准 Y=0，父级应保持单位缩放。由主程序移除旧场地及外部旧篮球架。场馆、HUD、动态灯光和地面碰撞由外部处理。五套 FBX 通过 `.meta` 绑定 URP Lit 材质，配套 `*Solids.json` 随同模型加载为静态 BoxCollider，网和座椅用简化轮廓。
 
 |资产|中心 (东, 北)|占地 m|组成|
 |---|---|---|---|

@@ -5,7 +5,7 @@ using System.Linq;
 using System.IO;
 using System.Collections.Generic;
 using System.Collections;
-namespace FeicuiCampus
+namespace FeicuiUnbound
 {
     // Copy to Scripts/ for a local Play Mode acceptance run, then remove. Never part of a build.
     [DefaultExecutionOrder(201)]
@@ -32,7 +32,7 @@ namespace FeicuiCampus
             for(int i=0;i<45;i++)yield return null;
             Physics.SyncTransforms();
             Say($"frames {first} -> {Time.frameCount} spawn={game.Player.transform.position} height={game.Player.transform.position.y} camera={view.transform.position}");
-            var inside=game.transform.Find("Feicui Campus · exterior");
+            var inside=game.transform.Find("Feicui Unbound · exterior");
             var renderers=inside.GetComponentsInChildren<MeshRenderer>(true);
             Say($"{renderers.Length} renderers, {renderers.Count(r=>r.sharedMaterials.Any(m=>!m||m.shader.name.Contains("Error")))} invalid materials");
             foreach(var r in renderers.Where(r=>r.name.Contains("CampusTerrain")||r.name.Contains("CampusWaterline")||r.name=="Shell"&&r.bounds.size.x>100f)) Say($"{r.name} {r.bounds}");

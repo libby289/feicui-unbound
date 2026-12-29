@@ -11,7 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from palette import OUT, PROJECT, HERE, SIGNS, MATS, PAVING, guid
 from unity_assets import slot_id
 
-scratch = PROJECT/'FeicuiCampus/Logs/FrogPass/MetroStudy'
+scratch = PROJECT/'FeicuiUnbound/Logs/FrogPass/MetroStudy'
 evidence = {}
 
 

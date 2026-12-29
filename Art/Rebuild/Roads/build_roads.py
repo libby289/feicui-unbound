@@ -20,8 +20,8 @@ sys.path.insert(0, str(SOURCE))
 from road_assets import SURFACES, create_materials, export_fbx, pack_textures, write_assets, write_if_changed
 
 REPO = SOURCE.parents[2]
-WORLD = REPO / 'FeicuiCampus/Assets/FeicuiCampus/Scripts/World'
-UNITY = REPO / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Roads'
+WORLD = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World'
+UNITY = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Roads'
 PREVIEWS = REPO / 'Previews/Rebuild/Roads'
 NETWORK = 'CampusRoadNetwork'
 LAKESIDE = 'CampusLakesideWalk'
@@ -404,7 +404,7 @@ def main():
     args = parser.parse_args(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else [])
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
-    scene.name = 'Feicui Campus | Outdoor paving'
+    scene.name = 'Feicui Unbound | Outdoor paving'
     materials = create_materials()
     plan, shore = read_plan()
     tiles = tessellate(plan)

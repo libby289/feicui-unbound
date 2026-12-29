@@ -7,8 +7,8 @@ import re
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
-OUT = PROJECT/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/StoneBridge'
-SCRIPT = PROJECT/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusStoneBridge.cs'
+OUT = PROJECT/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/StoneBridge'
+SCRIPT = PROJECT/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusStoneBridge.cs'
 BASE = 60.0
 LENGTHS = {'Span60': BASE, 'Span5896': 58.96}
 SCALE = BASE/198.6

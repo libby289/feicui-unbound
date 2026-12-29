@@ -12,8 +12,8 @@ sys.dont_write_bytecode = True
 from skin import N, Skin, bell, canopy, unit
 
 HERE = Path(__file__).resolve().parent
-ASSETS = HERE.parents[3] / 'FeicuiCampus/Assets'
-GAME = ASSETS / 'FeicuiCampus/Resources/JadeJet/Textures'
+ASSETS = HERE.parents[3] / 'FeicuiUnbound/Assets'
+GAME = ASSETS / 'FeicuiUnbound/Resources/JadeJet/Textures'
 BAND = 128
 
 # sRGB (RGB only), use source alpha, Standalone TextureImporterFormat.

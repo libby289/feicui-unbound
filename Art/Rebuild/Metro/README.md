@@ -6,7 +6,7 @@
 
 ## 接口及地图锚点
 
-`FeicuiCampus.CampusMetro.Build(Transform root, CampusMaterials m)` 接收校园外景根节点及现有材质集。同一根节点重复调用只放置一组。材质由 FBX 的 `externalObjects` 引用独立 URP Lit 资产，不改全局调色。缺少站棚时整组跳过，缺少某口的贴牌网格时跳过该口，3 号口缺失时不设导向牌。
+`FeicuiUnbound.CampusMetro.Build(Transform root, CampusMaterials m)` 接收校园外景根节点及现有材质集。同一根节点重复调用只放置一组。材质由 FBX 的 `externalObjects` 引用独立 URP Lit 资产，不改全局调色。缺少站棚时整组跳过，缺少某口的贴牌网格时跳过该口，3 号口缺失时不设导向牌。
 
 | 只读 Vector3 | OSM 节点 | 原始经度、纬度 WGS84 | 原投影 X, Z (m) | 游戏 X, Y, Z (m) | Unity Yaw |
 | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@
 
 ## 离线复核与重制
 
-在仓库根目录执行。普通 Python 需 Pillow、NumPy、Shapely 2.1+，当前工作区可使用 `References/.packages`。Blender 用独立后台进程及自带 Python。中间数据放在 `FeicuiCampus/Logs/FrogPass/MetroStudy/`。`placement.py` 更新本目录的落位图。
+在仓库根目录执行。普通 Python 需 Pillow、NumPy、Shapely 2.1+，当前工作区可使用 `References/.packages`。Blender 用独立后台进程及自带 Python。中间数据放在 `FeicuiUnbound/Logs/FrogPass/MetroStudy/`。`placement.py` 更新本目录的落位图。
 
 ```powershell
 $blender = 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe'

@@ -24,7 +24,7 @@ from interior_mesh import Workshop
 from interior_preview import gallery, library
 
 ROOT = HERE.parents[2]
-BASE = ROOT / 'FeicuiCampus/Assets/FeicuiCampus'
+BASE = ROOT / 'FeicuiUnbound/Assets/FeicuiUnbound'
 RES = BASE / 'Resources'
 KIT_DIR = RES / 'Rebuild/Interiors'
 PREVIEW = ROOT / 'Previews/Rebuild/Interiors'

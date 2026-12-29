@@ -5,7 +5,7 @@ from collections import Counter
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-ASSETS = REPO / 'FeicuiCampus/Assets/FeicuiCampus'
+ASSETS = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound'
 OUT = ASSETS / 'Resources/Rebuild/Colleges'
 RESEARCH = HERE.parent/'Survey/research'
 sys.path[:0] = [str(HERE.parent / p) for p in ('Site','Architecture')]

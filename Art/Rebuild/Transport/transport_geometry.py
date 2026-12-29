@@ -1,4 +1,4 @@
-"""Mesh, material and export tools for the original Feicui Campus transport assets.
+"""Mesh, material and export tools for the original Feicui Unbound transport assets.
 
 Specifications are written as (right, height, forward) in metres. Blender stores
 those coordinates as (-right, -forward, height). All source parts stay editable.
@@ -15,7 +15,7 @@ from mathutils.geometry import interpolate_bezier
 
 REPO = Path(__file__).resolve().parents[3]
 ART = Path(__file__).resolve().parent
-ASSETS = REPO / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Transport'
+ASSETS = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Transport'
 PREVIEWS = REPO / 'Previews/Rebuild/Transport'
 
 

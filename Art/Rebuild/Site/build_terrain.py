@@ -11,7 +11,7 @@ from mathutils.geometry import tessellate_polygon
 
 SOURCE = Path(__file__).resolve().parent
 REPO = SOURCE.parents[2]
-GAME = REPO / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Site'
+GAME = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Site'
 PREVIEWS = REPO / 'Previews/Rebuild/Site'
 SITE = json.loads((SOURCE / 'game_site.json').read_text(encoding='utf-8'))
 REFERENCE = json.loads((SOURCE / 'osm_feicui_reference.geojson').read_text(encoding='utf-8'))
@@ -218,7 +218,7 @@ if __name__ == '__main__':
     reference = bpy.data.scenes.new('02 | Georeferenced OSM study')
     survey(reference)
     notes = bpy.data.texts.new('SOURCE.txt')
-    notes.write('Feicui Campus shoreline\n© OpenStreetMap contributors · ODbL 1.0\n'
+    notes.write('Feicui Unbound shoreline\n© OpenStreetMap contributors · ODbL 1.0\n'
                 'See REFERENCES.md and fit_site.py. Runtime elevation is authored.\n'
                 'Use the scene selector for the separate georeferenced survey study.\n')
     bpy.context.window.scene = reference

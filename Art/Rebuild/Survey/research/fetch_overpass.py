@@ -25,7 +25,7 @@ MIRRORS = [
     "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
 ]
-UA = "FeicuiCampusResearch/1.0 (HFUT Feicui Lake campus reconstruction survey)"
+UA = "FeicuiUnboundResearch/1.0 (HFUT Feicui Lake campus reconstruction survey)"
 
 BASE = f'[out:json][timeout:180]'
 

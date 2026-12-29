@@ -8,7 +8,7 @@ import sys, math, hashlib, json
 sys.dont_write_bytecode=True
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[2]
-WORLD=REPO/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World'
+WORLD=REPO/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World'
 INPUT=HERE.parent/'Survey/research'
 sys.path.insert(0,str(HERE.parent/'Site'))
 from fit_site import xyz, area, ORIGIN

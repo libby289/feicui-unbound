@@ -1,4 +1,4 @@
-# Feicui Campus civil assets
+# Feicui Unbound civil assets
 
 `Feicui_Civil.blend` contains three editable scenes. In each scene, `EDIT` contains the component meshes and the game pivot, and `RENDER` contains the preview ground, lighting, and camera. The four original albedo textures are packed. Each Unity FBX is a single static mesh, with shared URP Lit materials and collider generation disabled.
 

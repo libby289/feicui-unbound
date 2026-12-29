@@ -36,7 +36,7 @@ class Workshop:
         self.collection = bpy.data.collections.new(name)
         self.collection.use_fake_user = True
         self.collection.asset_mark()
-        self.collection.asset_data.description = 'Feicui Campus interior prop. Metric. Origin matches the game placement anchor.'
+        self.collection.asset_data.description = 'Feicui Unbound interior prop. Metric. Origin matches the game placement anchor.'
         self.material = material
 
     def link(self, name, mesh, swatch, at=(0, 0, 0), rotation=None, texture_box=(0, 0, 1, 1), custom_uv=None):

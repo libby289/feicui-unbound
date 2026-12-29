@@ -1,6 +1,6 @@
-# Feicui Campus outdoor fixtures
+# Feicui Unbound outdoor fixtures
 
-`Feicui_Prop_Library.blend` contains the editable source with named component meshes, ground pivots, packed textures, and four preview scenes. `build_props.py` builds the Blender library, its Unity FBX files, and the shared URP material. The runtime folder is `FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Props/`.
+`Feicui_Prop_Library.blend` contains the editable source with named component meshes, ground pivots, packed textures, and four preview scenes. `build_props.py` builds the Blender library, its Unity FBX files, and the shared URP material. The runtime folder is `FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Props/`.
 
 ## Reference decisions
 

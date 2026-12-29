@@ -1,4 +1,4 @@
-"""Build the Feicui Campus furnishing library from metres in Unity game coordinates."""
+"""Build the Feicui Unbound furnishing library from metres in Unity game coordinates."""
 
 import argparse
 import math
@@ -18,7 +18,7 @@ from mathutils.geometry import tessellate_polygon
 
 ROOT = Path(__file__).resolve().parents[3]
 ART = Path(__file__).resolve().parent
-RESOURCES = ROOT / "FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Props"
+RESOURCES = ROOT / "FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Props"
 PREVIEWS = ROOT / "Previews/Rebuild/Props"
 TILE = 128
 WIDTH, HEIGHT = 1024, 512

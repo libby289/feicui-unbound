@@ -2,7 +2,7 @@
 from mathutils import Vector
 import math, bpy, sys
 from pathlib import Path
-PREV = Path(__file__).resolve().parents[3]/'FeicuiCampus/Logs/FrogPass/CollegeCourts'
+PREV = Path(__file__).resolve().parents[3]/'FeicuiUnbound/Logs/FrogPass/CollegeCourts'
 sc=bpy.context.scene
 sc.render.engine='CYCLES'; sc.cycles.samples=6; sc.cycles.max_bounces=3; sc.cycles.use_denoising=True
 sc.render.resolution_x=1280; sc.render.resolution_y=800; sc.render.resolution_percentage=100
@@ -24,7 +24,7 @@ def setup(view):
     name,eye,target,lens=view
     obj.location=eye; obj.rotation_euler=(Vector(target)-Vector(eye)).to_track_quat('-Z','Y').to_euler(); cam.lens=lens
     light.rotation_euler=Vector((-1 if eye[0]>target[0] else 1,.6 if eye[1]<target[1] else -.6,-1.27)).to_track_quat('-Z','Y').to_euler()
-setup(shots[-2]); sc.render.filepath='//../../../FeicuiCampus/Logs/FrogPass/CollegeCourts/BothCourts.png'
+setup(shots[-2]); sc.render.filepath='//../../../FeicuiUnbound/Logs/FrogPass/CollegeCourts/BothCourts.png'
 for a in bpy.context.screen.areas:
     if a.type=='VIEW_3D':
         v=a.spaces.active; v.region_3d.view_perspective='CAMERA'; v.clip_end=3000; v.overlay.show_overlays=False; v.shading.color_type='MATERIAL'

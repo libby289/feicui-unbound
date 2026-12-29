@@ -36,7 +36,7 @@ def srgb_form(hex_value,alpha=1.,factor=1.):
 
 
 def unity_surfaces(project, destination):
-    assets=project / 'Assets/FeicuiCampus'
+    assets=project / 'Assets/FeicuiUnbound'
     template=(assets/'Resources/FeicuiLit.mat').read_text(encoding='utf8').split('--- !u!114',1)[0]
     mat_folder=destination/'Materials'
     tex_folder=destination/'Textures'
@@ -103,7 +103,7 @@ def unity_surfaces(project, destination):
 
 def fbx_meta(project, pathname, used):
     path=pathname.with_name(pathname.name+'.meta')
-    source=project/'Assets/FeicuiCampus/Models/VELA_GT/VELA_GT.fbx.meta'
+    source=project/'Assets/FeicuiUnbound/Models/VELA_GT/VELA_GT.fbx.meta'
     text=source.read_text(encoding='utf8')
     importer=re.split(r'^  materials:',text,maxsplit=1,flags=re.M)[1]
     importer=importer.replace('  animationType: 2','  animationType: 0').replace('    importBlendShapes: 1','    importBlendShapes: 0')

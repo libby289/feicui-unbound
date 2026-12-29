@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
-WORLD = PROJECT/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World'
+WORLD = PROJECT/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World'
 ORIGIN = (117.19785, 31.77148)
 FACTOR = (111195*math.cos(math.radians(ORIGIN[1])), 111195)
 OUTER_LAKE = '87494667'
@@ -160,7 +160,7 @@ def main(xml_path):
 // Waterline geometry adapted from OpenStreetMap contributors (ODbL). See Art/Rebuild/Site/REFERENCES.md.
 using UnityEngine;
 
-namespace FeicuiCampus
+namespace FeicuiUnbound
 {
     internal static class CampusOsmShoreline
     {

@@ -11,7 +11,7 @@ $b = 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe'
 & $b -b --factory-startup --python-exit-code 1 -P Art/Rebuild/Cinema/render.py -- --save
 ```
 
-选择单独镜头时，将最后的 `--save` 换成 `--shots West`、`--shots Hello` 或 `--shots Vela`。夜景车灯、补光、雾和曝光由 `render.py` 在保存日景后切换，单独切换相机不会切换灯光。快速验证可使用 `--draft --shots Hello`，输出在 `FeicuiCampus/Logs/`，不改正式 PNG。
+选择单独镜头时，将最后的 `--save` 换成 `--shots West`、`--shots Hello` 或 `--shots Vela`。夜景车灯、补光、雾和曝光由 `render.py` 在保存日景后切换，单独切换相机不会切换灯光。快速验证可使用 `--draft --shots Hello`，输出在 `FeicuiUnbound/Logs/`，不改正式 PNG。
 
 - 主图：3840 × 2160、RGB 16 位 PNG、Cycles 自适应 24–320 采样、噪声阈值 0.015、最多 7 次反弹、OpenImageDenoise、AgX Medium High Contrast。脚本优先 OptiX，其次 CUDA。
-- 本次 RTX 4060 Laptop 使用 OptiX，三个镜头合计约 18 分 11 秒，详见本机 `FeicuiCampus/Logs/CyclesFinal.log`。运行时间取决于机器和场景。另见[实时截图与离线成片](../../../Previews/Cinema/README.md)。
+- 本次 RTX 4060 Laptop 使用 OptiX，三个镜头合计约 18 分 11 秒，详见本机 `FeicuiUnbound/Logs/CyclesFinal.log`。运行时间取决于机器和场景。另见[实时截图与离线成片](../../../Previews/Cinema/README.md)。

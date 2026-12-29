@@ -4,7 +4,7 @@
 
 ## 接口与落位
 
-[CampusAquatics.cs](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusAquatics.cs) 的入口是 `CampusAquatics.Build(Transform root, CampusMaterials m)`。传入校园外景根节点，重复调用按直接子节点名去重。所有材质由 [EastPool.fbx](../../../FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Aquatics/EastPool.fbx) 绑定，保留统一调用参数，不改校园材质或原始资产。共享代码已由集成方接入。
+[CampusAquatics.cs](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusAquatics.cs) 的入口是 `CampusAquatics.Build(Transform root, CampusMaterials m)`。传入校园外景根节点，重复调用按直接子节点名去重。所有材质由 [EastPool.fbx](../../../FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Aquatics/EastPool.fbx) 绑定，保留统一调用参数，不改校园材质或原始资产。共享代码已由集成方接入。
 
 | 项目 | 校园局部米制位置或范围 |
 | --- | --- |
@@ -15,7 +15,7 @@
 | 碰撞 | 四个厚 0.30 m、顶高 2.08 m 的静态盒围成封闭边界，门楣另一个盒到 2.58 m。全部为实心碰撞。池面无碰撞，无触发器，无游泳注册，不阻挡上空 |
 | 取景 | XYZ (528.82, 42, 263.08) 看 (497, 0, 313.90) 核对全景。(500.80, 1.69, 340.21) 看 (498.72, 1.29, 334.77) 核对北门。从东侧步道 (518.1, 1.7, 322.8) 朝西，检查栏杆与池梯 |
 
-`CampusAquatics.Contains(Vector3 position, float margin = 0f)` 接收校园局部坐标，忽略高度，按逆旋转后的矩形判断。半宽、半长分别是 13.2 和 22.8 m，四边各扩展 margin 米。当前 [CampusSitePlan](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusSitePlan.cs) 的 InSportsGround 已调用该方法，[CampusEnvironment](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusEnvironment.cs) 的网格乔木与灌木分别传递 4.2 m、2.1 m 的合计余量，范围为 34.8 × 54.0 m 和 30.6 × 49.8 m。路侧乔木另按 2.75 m、步道树按 2.5 m。边界不依赖初始化顺序，脚本不扫描、移动或隐藏已经生成的植被。整个校园共用种植随机序列，早期冲突点会随道路与种植规则变化。
+`CampusAquatics.Contains(Vector3 position, float margin = 0f)` 接收校园局部坐标，忽略高度，按逆旋转后的矩形判断。半宽、半长分别是 13.2 和 22.8 m，四边各扩展 margin 米。当前 [CampusSitePlan](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusSitePlan.cs) 的 InSportsGround 已调用该方法，[CampusEnvironment](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusEnvironment.cs) 的网格乔木与灌木分别传递 4.2 m、2.1 m 的合计余量，范围为 34.8 × 54.0 m 和 30.6 × 49.8 m。路侧乔木另按 2.75 m、步道树按 2.5 m。边界不依赖初始化顺序，脚本不扫描、移动或隐藏已经生成的植被。整个校园共用种植随机序列，早期冲突点会随道路与种植规则变化。
 
 ## 依据与推定
 

@@ -4,7 +4,7 @@ from hashlib import sha256
 import re
 
 ART = Path(__file__).resolve().parent
-ASSETS = ART.parents[2] / "FeicuiCampus/Assets/FeicuiCampus"
+ASSETS = ART.parents[2] / "FeicuiUnbound/Assets/FeicuiUnbound"
 RES = ASSETS / "Resources"
 MODELS = RES / "Rebuild"
 SERVICES = MODELS / "Services"

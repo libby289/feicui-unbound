@@ -16,7 +16,7 @@ from palette import HERE, PROJECT, OUT, PAVING
 from build_metro import Kit, materials
 import unity_assets
 
-scratch=PROJECT/'FeicuiCampus/Logs/FrogPass/MetroStudy'
+scratch=PROJECT/'FeicuiUnbound/Logs/FrogPass/MetroStudy'
 data=json.loads((scratch/'courts.json').read_text('utf8'))
 grade=.036
 

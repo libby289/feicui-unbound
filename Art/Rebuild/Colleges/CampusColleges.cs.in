@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace FeicuiCampus
+namespace FeicuiUnbound
 {
     // Generated from Art/Rebuild/Colleges/CampusColleges.cs.in and OSM geometry.
     // Use the campus root (X east, Z north, Y up). No legacy site scaling.

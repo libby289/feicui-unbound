@@ -10,7 +10,7 @@ import bmesh
 from mathutils import Vector, Matrix
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parents[2] / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Gates'
+OUT = HERE.parents[2] / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Gates'
 PORTAL = OUT.parent / 'Portal'
 OUT.mkdir(exist_ok=True, parents=True)
 

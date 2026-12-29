@@ -15,7 +15,7 @@ import model_windows as windows
 import unity_assets as u
 from facade_materials import blender_materials
 
-TEMP = HERE.parents[2] / "FeicuiCampus/Logs/FrogPass/ServiceStudy_0836"
+TEMP = HERE.parents[2] / "FeicuiUnbound/Logs/FrogPass/ServiceStudy_0836"
 TEMP.mkdir(exist_ok=True,parents=True)
 sites = {"Clinic":("training",-24.57143,-20,0), "Post":("north",9.8125,-12,0),
          "Market":("north",-9.8125,-12,0), "Books":("north",-24,-4.8,90)}

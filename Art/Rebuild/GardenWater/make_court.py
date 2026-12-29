@@ -11,8 +11,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
-GAME = PROJECT / 'FeicuiCampus'
-ASSETS = GAME / 'Assets/FeicuiCampus'
+GAME = PROJECT / 'FeicuiUnbound'
+ASSETS = GAME / 'Assets/FeicuiUnbound'
 RAW = HERE.parent / 'Survey/research/raw'
 DEST = ASSETS / 'Resources/Rebuild/GardenWater/LibraryCourt.bytes'
 sys.path.insert(0, str(PROJECT / 'References/.packages'))

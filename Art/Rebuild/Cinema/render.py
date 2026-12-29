@@ -14,9 +14,9 @@ from mathutils import Vector
 HERE = Path(__file__).resolve().parent
 REBUILD = HERE.parent
 ROOT = REBUILD.parents[1]
-RES = ROOT / 'FeicuiCampus/Assets/FeicuiCampus/Resources'
+RES = ROOT / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources'
 OUT = ROOT / 'Previews/Cinema'
-WORK = ROOT / 'FeicuiCampus/Logs'
+WORK = ROOT / 'FeicuiUnbound/Logs'
 parser = argparse.ArgumentParser()
 parser.add_argument('--draft', action='store_true')
 parser.add_argument('--shots', nargs='+', choices=['West', 'Hello', 'Vela'], default=['West', 'Hello', 'Vela'])

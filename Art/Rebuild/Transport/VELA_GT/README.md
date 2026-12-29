@@ -6,7 +6,7 @@ The work adds layered lamp collars and seals, machined exhaust lips, upholstered
 
 ## Unity integration
 
-The installed asset is `FeicuiCampus/Assets/FeicuiCampus/Models/VELA_GT/VELA_GT.fbx`. Blender's FBX reimport verified the 30-node hierarchy, 19 mesh names, transforms and material assignments. The FBX tree comparison verified the original nodes and material connections, the wheel, caliper, glass and `Tail_Light` mesh payloads, and the original retained faces in the four edited meshes. There are 339,276 triangles per full car. The pass added 17,365 detail triangles and removed 3,286 triangles from the interior loft.
+The installed asset is `FeicuiUnbound/Assets/FeicuiUnbound/Models/VELA_GT/VELA_GT.fbx`. Blender's FBX reimport verified the 30-node hierarchy, 19 mesh names, transforms and material assignments. The FBX tree comparison verified the original nodes and material connections, the wheel, caliper, glass and `Tail_Light` mesh payloads, and the original retained faces in the four edited meshes. There are 339,276 triangles per full car. The pass added 17,365 detail triangles and removed 3,286 triangles from the interior loft.
 
 Expected model-space Unity positions in metres, using Unity's X-right, Y-up, Z-forward axes. Each wheel roller has zero local translation under its carrier. Door fittings ride with the matching hinge, which travels 64 degrees around the car's up axis.
 
@@ -28,7 +28,7 @@ Run from the repository root. Get the original FBX from its initial local commit
 ```powershell
 $blender = 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe'
 $tool = 'Art/Rebuild/Transport/VELA_GT'
-$model = 'FeicuiCampus/Assets/FeicuiCampus/Models/VELA_GT/VELA_GT.fbx'
+$model = 'FeicuiUnbound/Assets/FeicuiUnbound/Models/VELA_GT/VELA_GT.fbx'
 $scratch = Join-Path ([System.IO.Path]::GetTempPath()) ('vela-' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $scratch | Out-Null
 $archive = Join-Path $scratch 'original.zip'

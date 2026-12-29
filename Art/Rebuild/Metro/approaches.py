@@ -16,9 +16,9 @@ research=HERE.parent/'Survey/research'
 sys.path.insert(0,str(research))
 import survey_geo
 
-scratch=PROJECT/'FeicuiCampus/Logs/FrogPass/MetroStudy'
+scratch=PROJECT/'FeicuiUnbound/Logs/FrogPass/MetroStudy'
 scratch.mkdir(exist_ok=True,parents=True)
-world=PROJECT/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World'
+world=PROJECT/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World'
 source=(world/'CampusMetro.cs').read_text('utf8')
 anchors={k:(float(x),float(z)) for k,x,z in re.findall(r'Vector3 (\w+) = new\(([-.\d]+)f, 0f, ([-.\d]+)f\);',source)}
 sites={int(i):(*anchors['Exit'+i],float(yaw)) for i,yaw in re.findall(r'Place\((\d), Exit\1, ([-.\d]+)f\)',source)}

@@ -271,7 +271,7 @@ def main():
     works, kit = [], {}
     for name, (build, params) in MODULES.items():
         work = Workshop(name, material)
-        work.collection.asset_data.description = 'Feicui Campus stairwell module. Metric. Gameplay anchor at origin.'
+        work.collection.asset_data.description = 'Feicui Unbound stairwell module. Metric. Gameplay anchor at origin.'
         build(work, *params)
         works.append(work)
         kit[name] = work.collection

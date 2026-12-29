@@ -11,7 +11,7 @@ from mathutils import Vector
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-OUT = ROOT/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Portal'
+OUT = ROOT/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Portal'
 PREVIEW = ROOT/'Previews/Survey/Portal'
 OUT.mkdir(exist_ok=True, parents=True)
 PREVIEW.mkdir(exist_ok=True, parents=True)

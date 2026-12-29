@@ -10,7 +10,7 @@ from mathutils.bvhtree import BVHTree
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-OUT = REPO / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Gates'
+OUT = REPO / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Gates'
 NAMES = ('NorthTwo', 'Guangyulan', 'Huancui', 'EastTrack', 'FeicuiWall', 'Jinxiu')
 
 

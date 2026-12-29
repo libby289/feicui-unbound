@@ -27,7 +27,7 @@
 
 `script recompile_status` 和 `console status`：编译通过、无控制台错误。Pipeline 在记录临时检查脚本的编译统计时出现字符编码警告，检查脚本最终完整执行。临时相机未写入场景；退出 Play Mode，恢复自动更新和后台运行设置，关闭本次批处理编辑器。
 
-仓库根目录执行 `Scripts/Build-Windows.ps1 -VerifyLaunch`。`WindowsBuild.log` 中可查到全部六个 FBX 与对应六个布局文件，`WindowsPlayer-Smoke.log` 确认独立版完成启动。输出目录 `Builds/FeicuiCampus/Windows`。
+仓库根目录执行 `Scripts/Build-Windows.ps1 -VerifyLaunch`。`WindowsBuild.log` 中可查到全部六个 FBX 与对应六个布局文件，`WindowsPlayer-Smoke.log` 确认独立版完成启动。输出目录 `Builds/FeicuiUnbound/Windows`。
 
 ```text
 Build Finished, Result: Success.

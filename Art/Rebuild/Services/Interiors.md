@@ -1,6 +1,6 @@
 # 综合楼与生活区室内
 
-通过 `FeicuiCampus.CampusInterior.Build(Transform parent, CampusBuilding data, CampusMaterials m)` 随原进门流程创建。按建筑键分派，复用房间缓存、家具库与楼梯。无需在室外生成器增加调用。没有改外壳、外门、地图、任务、NPC、营业状态或交互。这里描述的层数是玩家可以进入的范围。
+通过 `FeicuiUnbound.CampusInterior.Build(Transform parent, CampusBuilding data, CampusMaterials m)` 随原进门流程创建。按建筑键分派，复用房间缓存、家具库与楼梯。无需在室外生成器增加调用。没有改外壳、外门、地图、任务、NPC、营业状态或交互。这里描述的层数是玩家可以进入的范围。
 
 ## 楼层与坐标
 
@@ -25,7 +25,7 @@
 2. [总务部 2017 年开业通知](https://zwb.hfut.edu.cn/info/1029/2761.htm)明确教工餐厅在综合北楼三楼。[2023 年改造照片](https://zwb.hfut.edu.cn/info/1028/4691.htm)可见浅色圆角自助岛、保温盘、吊罩、深色结算台、绿植交叉架和网格顶，[2025 年记录](https://zwb.hfut.edu.cn/info/1029/6122.htm)佐证供餐。后墙矮柜、座区和通道为游戏估算。
 3. [2026 年食堂清单](https://zwb.hfut.edu.cn/info/1029/6471.htm)、[2025 年分区通知](https://zwb.hfut.edu.cn/info/1029/6230.htm)、[迎新图](https://bwzx.hfut.edu.cn/info/1003/3431.htm)、[第一食堂航图](https://jjc.hfut.edu.cn/info/1025/1471.htm)和[第五食堂施工图](https://jjc.hfut.edu.cn/info/1025/1493.htm)用于交叉定位。图面支持分楼，不能确定各食堂的楼层和档口。未给自选餐厅指定位置。游戏中的两层就餐区、配色、灯、器具和回收架均为推定。
 4. [2022 年通知](https://zwb.hfut.edu.cn/info/1029/3864.htm)仅证当年浴室安排。浴室仅展示前厅是游戏选择，不表示现实停业。生活服务厅沿用[室外窗位依据](README.md)，不推断具体商户、现营业状态和柜位。
-5. 校方原文及照片在工作区 `FeicuiCampus/Logs/FrogPass/Reality/` 下，见 `Reality.md`、`Sources.md` 和 `sources/s3010-img0.jpg`、`n3010-img0.jpg`、`staff2-img0.jpg`、`sec25.jpg`、`js1471-img2.jpeg`、`jjs1493-img5.png`。原图只供比对。
+5. 校方原文及照片在工作区 `FeicuiUnbound/Logs/FrogPass/Reality/` 下，见 `Reality.md`、`Sources.md` 和 `sources/s3010-img0.jpg`、`n3010-img0.jpg`、`staff2-img0.jpg`、`sec25.jpg`、`js1471-img2.jpeg`、`jjs1493-img5.png`。原图只供比对。
 
 ## 地理数据与验证边界
 

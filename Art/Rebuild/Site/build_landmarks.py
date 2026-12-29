@@ -16,7 +16,7 @@ from mathutils.geometry import tessellate_polygon
 
 REPO = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 SOURCE = REPO/'Art/Rebuild/Site'
-GAME = REPO/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Site'
+GAME = REPO/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Site'
 PREVIEW = REPO/'Previews/Rebuild/Site'
 RENDER = '--render' in sys.argv
 PI = math.pi
@@ -672,7 +672,7 @@ scene.view_settings.view_transform='AgX'
 scene.render.filepath='//../../Previews/Rebuild/Site/dongfeng_plaza.png'
 scene['Model source']='HFUT campus ten views, historic exterior photographs and game-space geometry contracts. See REFERENCES.md.'
 notes=bpy.data.texts.new('Landmark dimensions and sources')
-notes.write('Feicui Campus / landmark meshes\nWhite Egret deck and amphitheatre match the existing walkable profiles.\nEvery export uses metre-scale geometry. FBX files keep named SRP remap materials.\nSee REFERENCES.md beside the source.\n')
+notes.write('Feicui Unbound / landmark meshes\nWhite Egret deck and amphitheatre match the existing walkable profiles.\nEvery export uses metre-scale geometry. FBX files keep named SRP remap materials.\nSee REFERENCES.md beside the source.\n')
 for frame,(name,cam) in enumerate(views.items(),1):
     m=scene.timeline_markers.new(name,frame=frame); m.camera=cam
 scene.frame_set(1)

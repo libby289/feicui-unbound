@@ -8,7 +8,7 @@ import bpy
 from mathutils import Vector as V, Matrix
 
 HERE = Path(__file__).resolve().parent
-UNITY = HERE.parents[2] / 'FeicuiCampus/Assets/FeicuiCampus/Resources/JadeJet'
+UNITY = HERE.parents[2] / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/JadeJet'
 FBX = UNITY / 'JadeJet.fbx'
 BLEND = HERE / 'JadeJet.blend'
 PREVIEWS = HERE / 'previews'

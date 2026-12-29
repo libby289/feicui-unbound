@@ -13,7 +13,7 @@ from facade_designs import Building, portal
 from facade_materials import blender_materials
 from build_exteriors import sign_sculptor
 
-DEST=REPO/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Architecture'
+DEST=REPO/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Architecture'
 ASSET=DEST/'FCX_innovation.fbx'
 GUID='053af809aef6227560c2543a24804a5e'
 BUILDING=Building('innovation','工培中心','ENGINEERING TRAINING',WIDTH,DEPTH,18,'Science',90)

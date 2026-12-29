@@ -34,7 +34,7 @@ OSM 数据快照：`2026-12-16T02:27:05Z` ｜ 查询范围（S,W,N,E）：`31.76
 
 ```bash
 # 例：建筑组（其余两组同格式）
-curl -sS -m 300 -A "FeicuiCampusResearch/1.0 (HFUT Feicui Lake campus reconstruction survey)" \
+curl -sS -m 300 -A "FeicuiUnboundResearch/1.0 (HFUT Feicui Lake campus reconstruction survey)" \
   -H "Accept: application/json" --data-urlencode 'data=[out:json][timeout:180];(nwr["building"](31.760,117.185,31.783,117.215);nwr["building:part"](...););out tags geom;' \
   https://overpass-api.de/api/interpreter -o raw/buildings.json
 python Art/Rebuild/Survey/research/fetch_overpass.py   # 一键重抓三组并合并

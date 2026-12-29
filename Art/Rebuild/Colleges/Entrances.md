@@ -44,7 +44,7 @@
 
 ## 接入及复核
 
-[CampusColleges.cs](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusColleges.cs) 在原建筑首次载入时调用 [CampusCollegeDetails.cs](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusCollegeDetails.cs)。以台阶外沿减玻璃门坐标得到外法向，向内退 0.18 m 回到墙面。门宽、最低踏步相对雨棚的 0.66 m 偏移和 0.36 m 上平台取自 [build_colleges.py](build_colleges.py) 的 `LOTS` 和 `entry()`。正余量的种植避让包含外门厅，原始平面和地图轮廓不变。
+[CampusColleges.cs](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusColleges.cs) 在原建筑首次载入时调用 [CampusCollegeDetails.cs](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusCollegeDetails.cs)。以台阶外沿减玻璃门坐标得到外法向，向内退 0.18 m 回到墙面。门宽、最低踏步相对雨棚的 0.66 m 偏移和 0.36 m 上平台取自 [build_colleges.py](build_colleges.py) 的 `LOTS` 和 `entry()`。正余量的种植避让包含外门厅，原始平面和地图轮廓不变。
 
 **独立导出**　以 Blender 5.3 后台工厂设置运行 `build_colleges.py`，生成包含十个集合的可编辑源，默认只发布 CollegeA、CollegeB、Lab03、Lab04 四个 FBX。脚本从 [模板](CampusColleges.cs.in) 生成运行时数组及入口、LOD 和轮廓逻辑。仅在明确需要重导所有学院时才用 `-- --all-colleges`。默认不渲染。另起后台进程运行 `verify.py` 进行源文件与 FBX 回读检查。
 
@@ -55,7 +55,7 @@
 
 ## 十处一层大厅与青年作品展
 
-**游戏化推定**　[CampusInterior.cs](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusInterior.cs) 负责室内外壳、楼名 `data.Name` 和楼梯接入，[CampusInterior.Colleges.cs](../../../FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusInterior.Colleges.cs) 只布置一层大厅。
+**游戏化推定**　[CampusInterior.cs](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusInterior.cs) 负责室内外壳、楼名 `data.Name` 和楼梯接入，[CampusInterior.Colleges.cs](../../../FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusInterior.Colleges.cs) 只布置一层大厅。
 
 前述校方地图、建筑照片和效果图只用于识别片区和提取外观元素。没有十处一层的实测平面、展陈清单或活动记录。大厅布局、色彩、家具、展品和“校园节开放日 · 青年作品展”均为游戏创作。各实验楼的主题不代表实际学科分配，工训片区的两项展览也不指认分楼用途。游戏内只显示楼名、展讯、作品名和观展提示。
 

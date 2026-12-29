@@ -6,7 +6,7 @@
 
 ## 接入
 
-在 `FeicuiCampus` 命名空间中，待 `CampusEnvironment.Build` 原有的 `CampusArchitecture.Facade` 循环结束后、返回室外根物体前调用一次。
+在 `FeicuiUnbound` 命名空间中，待 `CampusEnvironment.Build` 原有的 `CampusArchitecture.Facade` 循环结束后、返回室外根物体前调用一次。
 
 ```csharp
 CampusServices.Build(root, materials);
@@ -46,7 +46,7 @@ CampusServices.Build(root, materials);
 
 ## 本地复核方式
 
-在项目根目录使用 Python 3 和 Pillow 运行 `python -B Art/Rebuild/Services/paint_atlas.py`，读取系统微软雅黑与 Bahnschrift 字体。用 **单独** 的 Blender 5.3 后台进程运行以下脚本，前者生成可编辑文件、四份 FBX 和独立资源元数据，后者回读实物，并把检查记录和可选取景图写入 `FeicuiCampus/Logs/FrogPass/ServiceStudy_0836/`。检查使用已有的建筑材质定义和纹理，不向原资产写入。
+在项目根目录使用 Python 3 和 Pillow 运行 `python -B Art/Rebuild/Services/paint_atlas.py`，读取系统微软雅黑与 Bahnschrift 字体。用 **单独** 的 Blender 5.3 后台进程运行以下脚本，前者生成可编辑文件、四份 FBX 和独立资源元数据，后者回读实物，并把检查记录和可选取景图写入 `FeicuiUnbound/Logs/FrogPass/ServiceStudy_0836/`。检查使用已有的建筑材质定义和纹理，不向原资产写入。
 
 ```powershell
 & 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe' -b --factory-startup --disable-autoexec --python-exit-code 1 --python Art/Rebuild/Services/model_windows.py

@@ -10,7 +10,7 @@ from residence import Court, OSM_IDS
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
-WORLD=ROOT/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World'
+WORLD=ROOT/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World'
 
 
 def audit():

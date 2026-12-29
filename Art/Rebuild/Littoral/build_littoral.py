@@ -9,8 +9,8 @@ import bpy
 from mathutils import Vector
 
 HERE = Path(__file__).resolve().parent
-CAMPUS = HERE.parents[2]/'FeicuiCampus'
-OUT = CAMPUS/'Assets/FeicuiCampus/Resources/Rebuild/Littoral'
+CAMPUS = HERE.parents[2]/'FeicuiUnbound'
+OUT = CAMPUS/'Assets/FeicuiUnbound/Resources/Rebuild/Littoral'
 LOG = CAMPUS/'Logs/Littoral'
 PLAN = json.loads((HERE.parents[2]/'References/Littoral/plants.json').read_text('utf8'))
 WATER = PLAN['level']
@@ -312,7 +312,7 @@ def studio(scene, beds):
     scene.render.resolution_x,scene.render.resolution_y=1360,820
     scene.render.resolution_percentage=100
     scene.render.image_settings.file_format='PNG'
-    scene.render.filepath='//../../../FeicuiCampus/Logs/Littoral/Detail.png'
+    scene.render.filepath='//../../../FeicuiUnbound/Logs/Littoral/Detail.png'
     scene.view_settings.view_transform='AgX'
     scene.view_settings.look='AgX - Medium High Contrast'
     for area in bpy.context.screen.areas:

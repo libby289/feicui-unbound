@@ -9,14 +9,14 @@ using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using Object = UnityEngine.Object;
 
-namespace FeicuiCampus.Editor
+namespace FeicuiUnbound.Editor
 {
     // Copy into a disposable project's Editor folder, then run Begin in a persistent
     // batch process with graphics enabled. The smoke test never saves the scene.
     [InitializeOnLoad]
     internal static class CampusCharacterSmoke
     {
-        private const string Active = "FeicuiCampus.CharacterSmoke.Active";
+        private const string Active = "FeicuiUnbound.CharacterSmoke.Active";
         private const BindingFlags Instance = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
         private static double deadline;
         private static int runtimeErrors;
@@ -86,7 +86,7 @@ namespace FeicuiCampus.Editor
                     Require(skin.bones.Length == 14 && skin.bones.All(t => t), $"{design}/{skin.name} bone array");
                     Require(mesh.HasVertexAttribute(VertexAttribute.Color) && mesh.HasVertexAttribute(VertexAttribute.TexCoord0),
                         $"{design}/{skin.name} vertex channels");
-                    Require(skin.sharedMaterials.Length == 1 && skin.sharedMaterial.shader.name == "FeicuiCampus/Rebuild/Character Surface",
+                    Require(skin.sharedMaterials.Length == 1 && skin.sharedMaterial.shader.name == "FeicuiUnbound/Rebuild/Character Surface",
                         $"{design}/{skin.name} material remap");
                 }
                 long hi = skins.Where(s => !s.name.EndsWith("_LOD1")).Sum(s => (long)s.sharedMesh.GetIndexCount(0) / 3);

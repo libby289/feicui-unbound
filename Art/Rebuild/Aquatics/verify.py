@@ -11,10 +11,10 @@ import numpy as np
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-ASSETS = ROOT/'FeicuiCampus/Assets'
-RB = ASSETS/'FeicuiCampus/Resources/Rebuild'
+ASSETS = ROOT/'FeicuiUnbound/Assets'
+RB = ASSETS/'FeicuiUnbound/Resources/Rebuild'
 GAME = RB/'Aquatics'
-SCRIPT = ASSETS/'FeicuiCampus/Scripts/World/CampusAquatics.cs'
+SCRIPT = ASSETS/'FeicuiUnbound/Scripts/World/CampusAquatics.cs'
 RAW = HERE.parent/'Survey/research/raw'
 read = lambda f: f.read_text(encoding='utf-8-sig')
 

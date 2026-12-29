@@ -3,11 +3,11 @@ param([switch]$VerifyLaunch)
 
 $ErrorActionPreference = 'Stop'
 $repository = (Get-Item -LiteralPath (Split-Path -Parent $PSScriptRoot)).FullName
-$project = Join-Path $repository 'FeicuiCampus'
+$project = Join-Path $repository 'FeicuiUnbound'
 $builds = Join-Path $repository 'Builds'
-$outputRoot = Join-Path $builds 'FeicuiCampus'
+$outputRoot = Join-Path $builds 'FeicuiUnbound'
 $logRoot = Join-Path $project 'Logs'
-$playerName = 'Feicui Campus.exe'
+$playerName = 'Feicui Unbound.exe'
 
 function Get-VerifiedDirectory([string]$Path) {
     $expected = [IO.Path]::GetFullPath($Path)
@@ -66,7 +66,7 @@ function Test-PlayerLaunch([string]$Executable, [string]$Log) {
             if ($runtime -match $startupError) {
                 throw "Smoke test: Unity reported a startup error. See $Log"
             }
-            $loaded = $runtime -match 'Initialize engine version:' -and $runtime -match 'Feicui Campus ready \S+ \| buildings=[1-9]\d* \| exteriorNPCs=[1-9]\d*'
+            $loaded = $runtime -match 'Initialize engine version:' -and $runtime -match 'Feicui Unbound ready \S+ \| buildings=[1-9]\d* \| exteriorNPCs=[1-9]\d*'
         }
         if (!$loaded) { throw "Smoke test: campus, actors and HUD did not finish the first frame within 90 seconds. See $Log" }
         if ($player.WaitForExit(3500)) {
@@ -90,12 +90,12 @@ function Test-PlayerLaunch([string]$Executable, [string]$Log) {
 function Get-UnitySettingSnapshot {
     $snapshot = @{}
     foreach ($path in @(
-        'FeicuiCampus/Assets/Settings/PC_RPAsset.asset'
-        'FeicuiCampus/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset'
-        'FeicuiCampus/ProjectSettings/EditorBuildSettings.asset'
-        'FeicuiCampus/ProjectSettings/GraphicsSettings.asset'
-        'FeicuiCampus/ProjectSettings/ProjectAuditorSettings.asset'
-        'FeicuiCampus/ProjectSettings/ProjectSettings.asset'
+        'FeicuiUnbound/Assets/Settings/PC_RPAsset.asset'
+        'FeicuiUnbound/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset'
+        'FeicuiUnbound/ProjectSettings/EditorBuildSettings.asset'
+        'FeicuiUnbound/ProjectSettings/GraphicsSettings.asset'
+        'FeicuiUnbound/ProjectSettings/ProjectAuditorSettings.asset'
+        'FeicuiUnbound/ProjectSettings/ProjectSettings.asset'
     )) {
         $file = Join-Path $repository $path
         if (!(Test-Path -LiteralPath $file -PathType Leaf)) { continue }
@@ -160,7 +160,7 @@ try {
     & $unity build $project --target StandaloneWindows64 --output $exe --log-file $log `
         --allow-dirty-build --non-interactive --no-tail
     if ($LASTEXITCODE -ne 0) { throw "Unity build failed (exit $LASTEXITCODE). See $log" }
-    foreach ($file in @($playerName, 'UnityPlayer.dll', 'Feicui Campus_Data\globalgamemanagers', 'Feicui Campus_Data\level0')) {
+    foreach ($file in @($playerName, 'UnityPlayer.dll', 'Feicui Unbound_Data\globalgamemanagers', 'Feicui Unbound_Data\level0')) {
         if (!(Test-Path -LiteralPath (Join-Path $pendingPath $file) -PathType Leaf)) { throw "Missing from build: $file" }
     }
     if ($VerifyLaunch) { Test-PlayerLaunch $exe (Join-Path $logRoot 'WindowsPlayer-Smoke.log') }

@@ -110,7 +110,7 @@ def compose(scene,k):
     test.object('Existing context',test.sections.keys(),scene.collection)
     if k=='3':
         fence=read_mesh('PerimeterFence6m', OUT.parent/'Civil',None)
-        shoreline=(PROJECT/'FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusOsmShoreline.cs').read_text('utf8')
+        shoreline=(PROJECT/'FeicuiUnbound/Assets/FeicuiUnbound/Scripts/World/CampusOsmShoreline.cs').read_text('utf8')
         pts=[tuple(map(float,q)) for q in re.findall(r'Vector2\(([-.\d]+)f, ([-.\d]+)f\)',shoreline.split('Boundary =')[1].split('};')[0])]
         for a,b in zip(pts,pts[1:]):
             if math.dist(a,(sx,sy))>45 or a[0]<159 or b[0]<159:

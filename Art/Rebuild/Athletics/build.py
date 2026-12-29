@@ -9,7 +9,7 @@ import numpy as np
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
-GAME=ROOT/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Athletics'
+GAME=ROOT/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Athletics'
 PRE=ROOT/'Previews/Survey/Athletics'
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(HERE.parent/'Roads'))

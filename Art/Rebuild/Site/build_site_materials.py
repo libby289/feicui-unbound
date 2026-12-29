@@ -5,7 +5,7 @@ import uuid
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parents[2] / 'FeicuiCampus/Assets/FeicuiCampus'
+PROJECT = HERE.parents[2] / 'FeicuiUnbound/Assets/FeicuiUnbound'
 OUT = PROJECT / 'Resources/Rebuild/Site/Materials'
 TEMPLATE = PROJECT / 'Models/VELA_GT/Materials/Vela_Leather.mat'
 

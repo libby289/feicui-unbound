@@ -1,4 +1,4 @@
-"""Headless Blender source for the Feicui Campus visual-only civil kit."""
+"""Headless Blender source for the Feicui Unbound visual-only civil kit."""
 import math
 from pathlib import Path
 import struct
@@ -12,7 +12,7 @@ from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parents[3]
 ART = Path(__file__).resolve().parent
-GAME = ROOT / 'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Civil'
+GAME = ROOT / 'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Civil'
 PREVIEWS = ROOT / 'Previews/Rebuild/Civil'
 SURFACES = {
     'CivilFascia': ((0.45, 0.46, 0.43), 0.77, 0, 'Fascia'),

@@ -7,7 +7,7 @@ from mathutils import Vector
 sys.dont_write_bytecode=True
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
-DEST=ROOT/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild/Architecture'
+DEST=ROOT/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild/Architecture'
 PREVIEW=ROOT/'Previews/Survey/Signature'
 sys.path[:0]=[str(HERE),str(HERE.parent/'Architecture')]
 from build_exteriors import sign_sculptor, new_collection

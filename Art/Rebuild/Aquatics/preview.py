@@ -9,9 +9,9 @@ from mathutils import Vector, Matrix
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-RB = ROOT/'FeicuiCampus/Assets/FeicuiCampus/Resources/Rebuild'
+RB = ROOT/'FeicuiUnbound/Assets/FeicuiUnbound/Resources/Rebuild'
 draft = '--draft' in sys.argv
-out = ROOT/'FeicuiCampus/Logs/FrogPass/Aquatics325191847' if draft else HERE
+out = ROOT/'FeicuiUnbound/Logs/FrogPass/Aquatics325191847' if draft else HERE
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.open_mainfile(filepath=str(HERE/'EastPool.blend'), load_ui=False, use_scripts=False)
 sc = bpy.context.scene

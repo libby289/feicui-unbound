@@ -3,7 +3,7 @@
 [翡翠蓝 / 银色 / 玻璃试样](JadeJet.jpg) · [1:1 通道裁片](proof.png) · [平铺和跨边界检修盖](layout.png)
 
 六张 **4096 × 4096、8 位/通道、无预乘** PNG 及各自的 `.png.meta` 位于
-`FeicuiCampus/Assets/FeicuiCampus/Resources/JadeJet/Textures/`，运行时资源名为 `JadeJet/Textures/<文件名不含扩展名>`。
+`FeicuiUnbound/Assets/FeicuiUnbound/Resources/JadeJet/Textures/`，运行时资源名为 `JadeJet/Textures/<文件名不含扩展名>`。
 白底不含固定涂装、机身编号、太阳高光或环境倒影。预览是读取这些 PNG 做的离线曲面试样，色带与灯光仅用于观察材质，不是游戏或 Blender 截图。
 
 ## UV 和用色

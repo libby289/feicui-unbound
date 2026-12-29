@@ -9,7 +9,7 @@ sys.dont_write_bytecode = True
 import unity_assets as u
 
 RAW = u.ART.parent / "Survey/research/raw"
-AUDIT = u.ART.parents[2] / "FeicuiCampus/Logs/FrogPass/ServiceStudy_0836/audit.json"
+AUDIT = u.ART.parents[2] / "FeicuiUnbound/Logs/FrogPass/ServiceStudy_0836/audit.json"
 WORLD = u.SCRIPT.parent
 SOURCES = {"Clinic":325194787, "Post":3358997891, "Market":325194785, "Books":325194786}
 
