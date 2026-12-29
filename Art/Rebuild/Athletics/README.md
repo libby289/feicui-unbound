@@ -14,7 +14,7 @@
 
 ## 来源及复现
 
-地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。本地 Survey 的 osm_feicui_reference.geojson 对应 way 1501690345、1501690349、324909361、324908687、324908688，预留 324909350。采用指定中心与占地。参考[合工大校园地图](https://www.hfut.edu.cn/info/1145/4260.htm)的 map3.jpg、[校园照片目录](https://commons.wikimedia.org/wiki/Category:Hefei_University_of_Technology)的 photos-sheet.jpg、photos.txt 和照片 13、14、24、29、31，以及 [IFAB 球场与球门](https://www.theifab.com/laws/latest/the-field-of-play/)。贴图由脚本生成。
+地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。本地 Survey 的 osm_feicui_reference.geojson 对应 way 1501690345、1501690349、324909361、324908687、324908688，预留 324909350。采用指定中心与占地。参考[合工大校园地图](https://www.hfut.edu.cn/info/1145/4260.htm)的[总平面图](../Survey/research/photos/official_master_plan_feicui.jpg)、[校园照片目录](https://commons.wikimedia.org/wiki/Category:Hefei_University_of_Technology)的 photos-sheet.jpg、photos.txt 和照片 13、14、24、29、31，以及 [IFAB 球场与球门](https://www.theifab.com/laws/latest/the-field-of-play/)。贴图由脚本生成。
 
 在仓库根目录执行。只更新北门看台时可给 build.py 在 `--` 后追加 `--stand-only`，共用既有运动区材质，不重写其余场地 FBX。若连同低看台通道一起修改，使用 `--stand-only --with-track`，同时更新两处共用的 Track400。生成器会重建源模型，手工修改先另存。它读取同仓库 Roads 的材质和 FBX 工具，用 Windows 黑体制作看台字形。交付的 blend 已内嵌贴图，字形已转网格。验证脚本只回读文件，报告写入 `Previews/Survey/Athletics/validation.json`。
 

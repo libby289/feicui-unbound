@@ -31,7 +31,7 @@
 已导出的资源可直接用 Unity 打开。下列命令只在修改规划或生成器后使用，会覆盖同名模型或导出文件。手工调整过的模型需先另存。请从仓库根目录运行，使用带 Shapely 2.1+、Pillow 的 Python 3.10+ 和 Blender 5.3。Blender 需要独立的内置 Python 环境。建模脚本使用 Windows 字体。
 
 1. 可进入建筑的入口、朝向和尺寸位于 `FeicuiCampus/Assets/FeicuiCampus/Scripts/World/CampusLayout.cs`。学院轮廓及运行时逻辑由 `Colleges/build_colleges.py` 与 `Colleges/CampusColleges.cs.in` 生成。学院有变化时先运行它，再生成总平面。学院导入设置必须保留 Read/Write，Windows 运行时需要读网格创建碰撞。
-2. `plan.py` 生成 `CampusOsmShoreline.cs`、总平面图、统计和临时的 `FeicuiCampus/Logs/Survey/surface.json`。`build_ground.py` 消费这份三角面数据，写入 [CampusSurvey.blend](CampusSurvey.blend) 和 Unity 地表、水面、铺地 FBX。
+2. `plan.py` 生成 `CampusOsmShoreline.cs`、总平面图、统计和共享地表数据 [surface.json](../../../References/Survey/surface.json)。`build_ground.py` 消费这份三角面数据，写入 [CampusSurvey.blend](CampusSurvey.blend) 和 Unity 地表、水面、铺地 FBX。
 3. `build_blocks.py` 生成 [CampusBlocks.blend](CampusBlocks.blend) 与 37 个建筑外观。另两栋由 [Signature](../Signature) 独立生成。`build_district.py` 使用已保存的 `district.json` 构建 [District.blend](District.blend)，仅更新周边数据时才需要 `python Art/Rebuild/Survey/district.py <周边OSM文件路径>`。
 
 ```powershell

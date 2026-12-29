@@ -1,6 +1,6 @@
 # 励人湖岸线植物重建
 
-本目录的 `plan.py` 从仓库内的 OSM 岸线与湖心岛几何中生成植物床分布，`build_littoral.py` 使用 Blender 5.3 生成芦苇、睡莲、荷花和挺水植物的近景与远景网格。坐标沿用项目场地基准，Blender 为东、北、上，Unity 为东、上、北转换后的场地坐标。
+本目录的 `plan.py` 从仓库内的 OSM 岸线与湖心岛几何中生成植物床分布，写入 [plants.json](../../../References/Littoral/plants.json)。`build_littoral.py` 使用 Blender 5.3 生成芦苇、睡莲、荷花和挺水植物的近景与远景网格。坐标沿用项目场地基准，Blender 为东、北、上，Unity 为东、上、北转换后的场地坐标。
 
 `LirenBeds.fbx` 由每个调查植物床的空物体作为定位枢轴，并包含 `_Fine` 和 `_Mass` 两组网格。Unity 的 `CampusLittoral` 在场景生成时实例化它，并按枢轴配置运行时 LOD。近景保留花瓣和叶片细节，远景保留岸线色块和轮廓。
 

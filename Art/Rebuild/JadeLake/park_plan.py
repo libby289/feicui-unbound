@@ -7,7 +7,7 @@ import random
 import sys
 from pathlib import Path
 
-from shore import HERE, GAME, SURVEY, features, outline
+from shore import HERE, SURVEY, features, outline
 from shapely import (Point, Polygon, LineString, box, union_all, get_parts, prepare,
                      constrained_delaunay_triangles, set_precision)
 from shapely.affinity import rotate
@@ -73,7 +73,7 @@ def read_site():
                 'service':3.35,'residential':4.5}.get(e.tags['highway'],2.2)
         access.append(axis.buffer(half,quad_segs=4))
     # Account for real intersections, lane markings and offsets of the built road network.
-    source = GAME/'Logs/Survey/surface.json'
+    source = HERE.parents[2]/'References/Survey/surface.json'
     if source.is_file():
         for kind,faces in json.loads(source.read_text('utf8'))['meshes'].items():
             if not kind.startswith('Road'): continue

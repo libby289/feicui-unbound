@@ -11,7 +11,7 @@ from road_assets import create_materials,export_fbx,Finish,write_assets,write_if
 from tempfile import TemporaryDirectory
 # Keep survey-only materials out of the legacy Roads/build_roads.py generator.
 roads.SURFACES['RoadTerracotta']=Finish('BD7055',2.4,.36)
-src=json.loads((HERE.parents[2]/'FeicuiCampus/Logs/Survey/surface.json').read_text('utf8'))
+src=json.loads((HERE.parents[2]/'References/Survey/surface.json').read_text('utf8'))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.preferences.filepaths.save_version=0
 scene=bpy.context.scene

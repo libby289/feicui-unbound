@@ -11,7 +11,7 @@ ASSETS = GAME / 'Assets/FeicuiCampus'
 DEST = ASSETS / 'Resources/Rebuild/JadeLake'
 CS = ASSETS / 'Scripts/World/CampusJadeLake.cs'
 SURVEY = HERE.parent / 'Survey'
-sys.path[:0] = [str(SURVEY/'research'), str(GAME/'Logs/Survey/packages')]
+sys.path[:0] = [str(SURVEY/'research'), str(HERE.parents[2]/'References/.packages')]
 from survey_geo import load, ORIGIN
 from shapely import Polygon, LinearRing
 from shapely.geometry.polygon import orient

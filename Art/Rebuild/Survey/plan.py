@@ -265,7 +265,9 @@ for mat,y,area in levels:
 jade=jade_terrain.water()
 assert jade.distance(site)>3.25 and jade.distance(asphalt)>3.25
 west=jade_terrain.basin(jade)
-(OUT/'surface.json').write_text(json.dumps(dict(shore=shore,island=ring(island),meshes=triangles,jadeTerrain=west),separators=(',',':')),'utf8')
+surface=ROOT/'References/Survey/surface.json'
+surface.parent.mkdir(parents=True,exist_ok=True)
+surface.write_text(json.dumps(dict(shore=shore,island=ring(island),meshes=triangles,jadeTerrain=west),separators=(',',':')),'utf8')
 # Code generation retains OSM way IDs for inspection in the game source.
 def vec(p):return 'new Vector2(%.3ff, %.3ff)'%tuple(p)
 def array(name,points):

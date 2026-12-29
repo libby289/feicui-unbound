@@ -11,10 +11,10 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 GAME = ROOT / 'FeicuiCampus'
-LOG = GAME / 'Logs/Littoral'
+OUTPUT = ROOT / 'References/Littoral'
 WORLD = GAME / 'Assets/FeicuiCampus/Scripts/World'
 ASSETS = GAME / 'Assets/FeicuiCampus/Resources/Rebuild/Littoral'
-sys.path.insert(0, str(GAME / 'Logs/Survey/packages'))
+sys.path.insert(0, str(ROOT / 'References/.packages'))
 sys.path.insert(0, str(HERE.parent / 'Site'))
 from shapely import LineString, Polygon, Point, box, union_all
 from shapely.affinity import rotate, scale
@@ -86,8 +86,15 @@ def survey():
     for data in re.findall(r'new CampusBuilding\("[^"]+", "[^"]+", "[^"]+", (.*?), CampusBuildingKind', layout):
         x, y, w, d, h, yaw = numbers(data)
         structures.append(rotate(box(x-w/2, y-d/2, x+w/2, y+d/2), -yaw))
-    egret = LineString([(value(k), value('BridgeZ')) for k in ('BridgeWestX','BridgeEastX')])
-    bridges = [egret.buffer(2.1)] + [v.buffer(2.2) for v in groups['bridge'].values()]
+    # Unity defines the two arched bridges separately from the timber decks.
+    landmarks = (WORLD/'CampusLakeLandmarks.cs').read_text('utf8')
+    half_width = float(re.search(r'\bHalfWidth = ([\d.]+)f', landmarks)[1])
+    ends = {name: numbers(xy) for name, xy in re.findall(r'Vector2 (\w+) = new\(([^)]+)\);', landmarks)}
+    crossings = landmarks.split('[] Crossings =', 1)[1].split('};', 1)[0]
+    pairs = re.findall(r'\((\w+), (\w+), "', crossings)
+    assert len(pairs) == 2
+    bridges = [LineString([ends[a], ends[b]]).buffer(half_width) for a, b in pairs]
+    bridges.extend(v.buffer(2.2) for v in groups['bridge'].values())
     spans = (WORLD/'CampusPrecincts.cs').read_text('utf8').split('[] Decks =', 1)[1].split('};', 1)[0]
     for line in spans.splitlines():
         if '(new(' in line:
@@ -172,10 +179,10 @@ def planting(lake, masks):
 
 
 if __name__ == '__main__':
-    LOG.mkdir(parents=True,exist_ok=True)
+    OUTPUT.mkdir(parents=True,exist_ok=True)
     lake, runtime, masks, level = survey()
     beds = planting(lake, masks)
     for b in beds:
         print(b['name'], *(sum(p['kind']==k for p in b['plants']) for k in ('rush','lily','lotus')))
     data = dict(beds=beds, level=level, shore=list(lake.exterior.coords), island=list(lake.interiors[0].coords))
-    (LOG/'plants.json').write_text(json.dumps(data,indent=1),'utf8')
+    (OUTPUT/'plants.json').write_text(json.dumps(data,indent=1),'utf8')

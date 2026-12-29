@@ -60,10 +60,10 @@
 
 ## 离线复核
 
-在仓库根目录使用项目现有 `FeicuiCampus/Logs/Survey/packages` 或安装了 Shapely 2.1+ 和 NumPy 的 Python。当前生成环境为 Shapely 2.2.0、NumPy 2.5.5。不同 GEOS 版本可能改变三角形顺序。
+在仓库根目录使用项目现有 `References/.packages` 或安装了 Shapely 2.1+ 和 NumPy 的 Python。当前生成环境为 Shapely 2.2.0、NumPy 2.5.5。不同 GEOS 版本可能改变三角形顺序。
 
 ```powershell
-python -B Art/Rebuild/GardenWater/verify.py
+python -X utf8 -B Art/Rebuild/GardenWater/verify.py
 ```
 
-检查会在内存中重算网格，读取 `Logs/Survey/surface.json`、`Logs/Littoral/plants.json`、现有湖岸与楼体源码，校验碰撞、UV、坐标、相交及新资源 GUID。需要重生成时运行 `python -B Art/Rebuild/GardenWater/make_court.py`，它只写独立的 `LibraryCourt.bytes`。二进制以 GWC1 开头，依次是石材、红色嵌带、深色边石、池水与植物、碰撞面。每块为两个小端 uint32 计数、每顶点 5 个 float32 与 RGBA8、最后是 uint16 索引。无需重新导出图书馆或湖泊 FBX。
+检查会在内存中重算网格，读取 `References/Survey/surface.json`、`References/Littoral/plants.json`、现有湖岸与楼体源码，校验碰撞、UV、坐标、相交及新资源 GUID。需要重生成时运行 `python -B Art/Rebuild/GardenWater/make_court.py`，它只写独立的 `LibraryCourt.bytes`。二进制以 GWC1 开头，依次是石材、红色嵌带、深色边石、池水与植物、碰撞面。每块为两个小端 uint32 计数、每顶点 5 个 float32 与 RGBA8、最后是 uint16 索引。无需重新导出图书馆或湖泊 FBX。

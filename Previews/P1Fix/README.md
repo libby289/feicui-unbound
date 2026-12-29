@@ -14,4 +14,4 @@
 
 - Unity 编译 0 error；许可证 404 为既有授权后台噪声，不影响构建。
 - 自动路线连续两次 `passed=True`，0 异常：`flight ... retracted=True`、`civiliansDown 26->0`、`nuked/restored=True`、悬停 0 km/h、瞄准 `dotWanted=1.0000`、切弹 Q=核弹。
-- 截图：`flight-pad`（垫高后空中状态）、`cockpit`、`nuke-blast`、`spawn`；完整日志见 `route-p1.log`。
+- 截图：`flight-pad`（垫高后空中状态）、`cockpit`、[核爆](../AudioReal/nuke-blast.jpg)、[出生点](../AudioReal/spawn.jpg)；完整日志见 `route-p1.log`。

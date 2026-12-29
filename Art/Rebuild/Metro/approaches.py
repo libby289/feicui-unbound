@@ -90,7 +90,7 @@ if __name__=='__main__':
 shore=(world/'CampusOsmShoreline.cs').read_text('utf8')
 boundary=Polygon([(float(x),float(z)) for x,z in re.findall(
     r'Vector2\(([-.\d]+)f, ([-.\d]+)f\)',shore.split('Boundary =')[1].split('};')[0])])
-roadData=json.loads((PROJECT/'FeicuiCampus/Logs/Survey/surface.json').read_text('utf8'))['meshes']
+roadData=json.loads((PROJECT/'References/Survey/surface.json').read_text('utf8'))['meshes']
 
 
 def surface(names):

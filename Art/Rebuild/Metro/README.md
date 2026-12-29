@@ -61,16 +61,16 @@
 
 ## 离线复核与重制
 
-在仓库根目录执行。普通 Python 需 Pillow、NumPy、Shapely 2.1+，当前工作区可使用 `FeicuiCampus/Logs/Survey/packages`。Blender 用独立后台进程及自带 Python。中间数据放在 `FeicuiCampus/Logs/FrogPass/MetroStudy/`。`placement.py` 更新本目录的落位图。
+在仓库根目录执行。普通 Python 需 Pillow、NumPy、Shapely 2.1+，当前工作区可使用 `References/.packages`。Blender 用独立后台进程及自带 Python。中间数据放在 `FeicuiCampus/Logs/FrogPass/MetroStudy/`。`placement.py` 更新本目录的落位图。
 
 ```powershell
 $blender = 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe'
 & $blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python Art/Rebuild/Metro/verify_metro.py -- --site
-$env:PYTHONPATH = (Resolve-Path 'FeicuiCampus/Logs/Survey/packages').Path
+$env:PYTHONPATH = (Resolve-Path 'References/.packages').Path
 python -B Art/Rebuild/Metro/placement.py
 ```
 
-仅重制接驳时，使用已有 Survey 的 district.json 和 Logs/Survey/surface.json。若从零准备路网，可先用 `approaches.py --links-only` 独立生成 WalkLinks.json，待 Survey 生成路面后再执行以下三步。第一步只在内容改变时写折线，最后一步在临时目录输出六张预览。
+仅重制接驳时，使用已有 Survey 的 district.json 和 References/Survey/surface.json。若从零准备路网，可先用 `approaches.py --links-only` 独立生成 WalkLinks.json，待 Survey 生成路面后再执行以下三步。第一步只在内容改变时写折线，最后一步在临时目录输出六张预览。
 
 ```powershell
 python -B Art/Rebuild/Metro/approaches.py

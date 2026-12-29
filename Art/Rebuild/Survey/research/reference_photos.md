@@ -2,7 +2,7 @@
 
 调研人：photo-researcher ｜ 日期：2026-12-16 ｜ 范围：合肥工业大学翡翠湖校区（合肥经开区，丹霞路/环翠路/翡翠路/锦绣大道围合）
 
-> 读法：每条先列**证实的事实**（附来源），再写**推测/未证实**，最后写**与当前游戏模型的差异**（对照 `Previews/Survey/Unity/*.jpg`、`Previews/Survey/CampusPlan.png`、`Previews/Survey/Portal|Signature|Athletics|Colleges`、`Art/Rebuild/Survey/README.md`、`Art/Rebuild/Signature/README.md`）。参考图已统一复制到 `Art/Rebuild/Survey/research/photos/`（来源分三类：`searched-images` 检索下载图、`official_*` = 仓内 `FeicuiCampus/Logs/Survey/introN.jpg` 官方/公开图、`handmap_*` 手绘/导览图）。微信公众号正文多数只能取到摘要，已在文中标注。
+> 读法：每条先列**证实的事实**（附来源），再写**推测/未证实**，最后写**与当前游戏模型的差异**（对照 `Previews/Survey/Unity/*.jpg`、`Previews/Survey/CampusPlan.png`、`Previews/Survey/Portal|Signature|Athletics|Colleges`、`Art/Rebuild/Survey/README.md`、`Art/Rebuild/Signature/README.md`）。参考图已统一复制到 `Art/Rebuild/Survey/research/photos/`（来源分三类：`References/searched-images` 检索下载图、`official_*` = 校方公开照片、`handmap_*` 手绘/导览图）。微信公众号正文多数只能取到摘要，已在文中标注。
 >
 > 标注约定：✅官方文字/官方图／公开照片直接可见；☑️多源公开资料一致；❓推测、需核实。
 
@@ -36,7 +36,7 @@
 - 校门内外植被：香樟、法国冬青、栀子花、藤本月季、杜鹃等（同上 2018 综合办文）。
 
 **未证实 / 推测**
-- 当前模型里的"红色校名墙+金色黑体/行书中英文校名+白色阶梯侧墩+橙红 '60' 周年雕塑+白色平顶岗亭+拉丝金属电动门+深灰路面+浅灰方砖广场"——本轮**未取得北门实景照片**（多组图片搜索失败；维基共享有 `大北门后 - panoramio.jpg`，但当前环境无外网下载权限，未能打开；仓内 `intro*.jpg` 也无北门）。校名墙、60 雕塑、岗亭形态**无法逐项证实**，但也不与已知文字冲突，建议保留并另寻 Commons 照片核实。
+- 当前模型里的"红色校名墙+金色黑体/行书中英文校名+白色阶梯侧墩+橙红 '60' 周年雕塑+白色平顶岗亭+拉丝金属电动门+深灰路面+浅灰方砖广场"——本轮**未取得北门实景照片**（多组图片搜索失败；维基共享有 `大北门后 - panoramio.jpg`，但当前环境无外网下载权限，未能打开；当时的校方公开照片 也无北门）。校名墙、60 雕塑、岗亭形态**无法逐项证实**，但也不与已知文字冲突，建议保留并另寻 Commons 照片核实。
 
 **参考**
 - 文字：见上 3 条 URL；无实景图入库。
@@ -61,7 +61,7 @@
 
 **参考**
 - `photos/south_gate_day_baike.png`、`south_gate_day_baike2.jpg`、`official_south_gate_night.jpg`、`gate_stone_piers_ctrip_verify.jpg`
-- 百度百科词条图 `https://baike.baidu.com/item/合肥工业大学翡翠湖校区/11003239`；官方夜景图来自公众号"合肥工业大学"推文（intro12，经`FeicuiCampus/Logs/Survey/intro12.jpg`核对）。
+- 百度百科词条图 `https://baike.baidu.com/item/合肥工业大学翡翠湖校区/11003239`；官方夜景图来自公众号"合肥工业大学"推文（[南门夜景](photos/official_south_gate_night.jpg)，原编号 intro12）。
 
 **与当前模型的差异**
 - 当前 `CampusPlan.png` 把"南门"标在 (142,-411)，但未见对应的 Unity 预览图；若当前南门也只是普通校门/校名墙，需按上面的巨型门楼重建：门墩+厚梁+赭红面板+悬挑齿梁+两侧蓝绿玻璃翼墙+旗杆。若已建模，请对照：(a) 横梁外立面应为**深赭红底深色字**，当前若做成红墙金字/白字需改；(b) 悬挑齿梁为白色密排（约 16 根），梁底藻井；(c) 翼墙为玻璃+白横带；(d) 整体色调暖灰。
@@ -360,7 +360,7 @@
 
 ## 15. 附：参考图清单（`Art/Rebuild/Survey/research/photos/`）
 
-**官方/公开来源（经 `FeicuiCampus/Logs/Survey/intro*.jpg` 核对，原图来自综合办/官微等）**
+**官方/公开来源（见 `photos/official_*.jpg`，原图来自综合办/官微等）**
 - `official_plaza_lake_paving_autumn.jpg`（intro1：滨湖广场暖灰砖+橙红条带铺装、远处图书馆塔）、`official_library_plaza_dorm_paving.jpg`（intro2：图书馆前广场与湖、右侧疑似建艺馆）、`official_winter_campus_arch.jpg`（intro4：雪景建筑远景）、`official_library_aerial_2018.jpg`（intro5：湖上望图书馆：弧形石楼+圆塔+湖上白桥+图书馆前广场）、`official_plaza_aerial_old.jpg`（intro7：东风广场航拍：圆台+红看台+帆膜+白弧廊+宿舍群）、`official_plaza_tensile_under.jpg`（intro8：膜下暖色膜面、斜格构桅杆、临湖台阶上3人望图书馆）、`official_plaza_ground_sails.jpg`（intro9：广场地面：同心圆/放射铺装+红褐看台+白帆+桅杆）、`official_design_art_mist.jpg`（intro10：建艺馆雾景）、`official_south_gate_night.jpg`（intro12：南门夜景）、`official_classroom_corridor_blue.jpg`（intro13：白柱蓝灰梁连廊+蓝白教学楼+庭院）、`official_plaza_from_lake_dorms.jpg`（intro14：从湖看东风广场白帆/红看台/后方宿舍群）、`official_library_sunset_guaneting.jpg`（intro15：夕阳下图书馆全貌+塔+观鹅亭小亭+对岸建艺馆）、`official_master_plan_feicui.jpg`（newmap3：官方总平面图及图例）
 
 **网络检索图（来源见文中各节）**

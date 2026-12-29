@@ -25,7 +25,7 @@
 CampusLayout.cs (39 栋 id/名/尺寸/位置/yaw/kind, 第 55–93 行)
    │                         OSM 参考 Art/Rebuild/Site/osm_feicui_reference.geojson (227 要素)
    ├─► Survey/plan.py ──────► World/CampusOsmShoreline.cs (Boundary/Outer/Island/Bank/Promenade/Routes)
-   │      │                   FeicuiCampus/Logs/Survey/surface.json (7 层地表三角面, 20154 tri)
+   │      │                   References/Survey/surface.json (7 层地表三角面, 20154 tri)
    │      │                   Previews/Survey/CampusPlan.png
    │      └─► Survey/build_ground.py (Blender)
    │             ├─► Site/build_terrain.py → CampusTerrain.fbx (5.0MB) / CampusWaterline.fbx

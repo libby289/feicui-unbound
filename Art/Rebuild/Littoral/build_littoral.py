@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 CAMPUS = HERE.parents[2]/'FeicuiCampus'
 OUT = CAMPUS/'Assets/FeicuiCampus/Resources/Rebuild/Littoral'
 LOG = CAMPUS/'Logs/Littoral'
-PLAN = json.loads((LOG/'plants.json').read_text('utf8'))
+PLAN = json.loads((HERE.parents[2]/'References/Littoral/plants.json').read_text('utf8'))
 WATER = PLAN['level']
 UP = Vector((0, 0, 1))
 
@@ -366,6 +366,7 @@ def main():
     studio(scene, PLAN['beds'])
     bpy.ops.wm.save_as_mainfile(filepath=str(HERE/'LirenLittoral.blend'),compress=True)
     if '--preview' in sys.argv:
+        LOG.mkdir(parents=True, exist_ok=True)
         scene.render.filepath=str(LOG/'Detail.png')
         bpy.ops.render.render(write_still=True)
 

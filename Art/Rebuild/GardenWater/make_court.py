@@ -15,7 +15,7 @@ GAME = PROJECT / 'FeicuiCampus'
 ASSETS = GAME / 'Assets/FeicuiCampus'
 RAW = HERE.parent / 'Survey/research/raw'
 DEST = ASSETS / 'Resources/Rebuild/GardenWater/LibraryCourt.bytes'
-sys.path.insert(0, str(GAME / 'Logs/Survey/packages'))
+sys.path.insert(0, str(PROJECT / 'References/.packages'))
 from shapely import (Point, Polygon, box, union_all, get_parts,
                      set_precision, constrained_delaunay_triangles)
 from shapely.affinity import translate

@@ -28,5 +28,5 @@ Blender 按 X 横向、Y 进深、Z 高度建模，导入后对应 Unity 局部 
 ## 参考
 
 - `Art/Rebuild/Site/osm_feicui_reference.geojson`，科教楼 way/324750786，图书馆 way/324750777。图书馆保留弧岸、折入内院和西侧两翼，调整入口适配固定朝向。[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。
-- [校区照片](https://fchzhb.hfut.edu.cn/2200/) 和 `FeicuiCampus/Logs/Survey/intro5.jpg`、`intro8.jpg`、`intro15.jpg`。参考塔身玻璃带、外挑舱、圆盘、桅杆及临湖曲面窗。`photos.txt` 第 21、22 行的 Wikimedia Commons 图书馆照片补充门廊、石材、圆柱和桁架细节。
+- [校区照片](https://fchzhb.hfut.edu.cn/2200/) 和[图书馆航拍](../Survey/research/photos/official_library_aerial_2018.jpg)、[广场张拉膜](../Survey/research/photos/official_plaza_tensile_under.jpg)、[图书馆晚景](../Survey/research/photos/official_library_sunset_guaneting.jpg)。参考塔身玻璃带、外挑舱、圆盘、桅杆及临湖曲面窗。`photos.txt` 第 21、22 行的 Wikimedia Commons 图书馆照片补充门廊、石材、圆柱和桁架细节。
 - [总务部竣工验收照片](https://zwb.hfut.edu.cn/info/1028/2215.htm) 与 [校新闻网搬迁报道](https://news.hfut.edu.cn/info/1011/13769.htm)。参考双塔、镂空塔冠、两侧副楼与连廊，按地上 19 层和北门正面照片估算：底部两层 6.85 m，其余 17 层按 3.55 m 排窗，塔冠高 5.65 m。非实测高度。照片未写入模型。

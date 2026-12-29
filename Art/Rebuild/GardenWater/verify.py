@@ -80,7 +80,7 @@ def verify_mesh(water, base):
 
 
 def surfaces():
-    data = json.loads((court.GAME / 'Logs/Survey/surface.json').read_text('utf8'))
+    data = json.loads((court.PROJECT / 'References/Survey/surface.json').read_text('utf8'))
     # Include all triangles whose bounding boxes touch either study area and a 90 m margin.
     def near(t):
         return (min(p[0] for p in t) <= 133 and max(p[0] for p in t) >= -320 and
@@ -137,7 +137,7 @@ def verify_site(outline, water, base):
     for tag in ('road','walk','crossings','swans','buildings'):
         assert masks[tag].distance(jet) > radius
     assert masks['walk'].distance(area) > .7 and masks['road'].distance(area) > 41
-    beds = json.loads((court.GAME / 'Logs/Littoral/plants.json').read_text('utf8'))['beds']
+    beds = json.loads((court.PROJECT / 'References/Littoral/plants.json').read_text('utf8'))['beds']
     closest = min(jet.distance(Point(p['x'],p['y']))-p['radius'] for b in beds for p in b['plants'])
     assert closest > radius
     print('Jet centre to shore, nearest planting, swan pocket (m)',
@@ -147,11 +147,14 @@ def verify_site(outline, water, base):
         ring = line_merge(MultiLineString([[court.project(p) for p in m['geometry']]
                                           for m in members if m['role']=='outer']))
         assert ring.is_ring and Polygon(ring).disjoint(area) and Polygon(ring).distance(jet) > radius
-    for name, terrain in surfaces().items():
+    meshes = surfaces()
+    for name, terrain in meshes.items():
         assert terrain.disjoint(area) and terrain.distance(jet) > radius, name
-        if name == 'LakeWalk':
-            assert terrain.contains(Point(47.239,-334.536).buffer(1.6))
         print(name, 'to court / coping / jet centre (m)', [round(terrain.distance(p),4) for p in (area,pool,jet)])
+    # Survey/plan.py cuts the promenade around the adjoining sidewalk and plaza paving.
+    viewpoint = Point(47.239, -334.536).buffer(1.6)
+    paving = union_all([meshes[name] for name in ('LakeWalk', 'RoadWalkSlabs', 'RoadTerracotta')])
+    assert meshes['LakeWalk'].intersects(viewpoint) and paving.contains(viewpoint)
 
 
 def verify_meta():

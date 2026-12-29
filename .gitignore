@@ -1,5 +1,11 @@
 # Local Windows builds
 /Builds/
+/Temp/
+
+# Local modeling dependencies, downloaded copies and archived test shots
+/References/.packages/
+/References/searched-images/
+/Previews/Archive/
 
 # Unity-generated project data
 /FeicuiCampus/[Ll]ibrary/

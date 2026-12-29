@@ -7,6 +7,7 @@
 | `FeicuiCampus/` | Unity 工程、脚本、场景和游戏资源 |
 | `Art/VELA_GT/` | VELA GT 的 Blender 源文件，带车门和车轮绑定的文件为 `VELA_GT_Rigged.blend` |
 | `Art/Rebuild/` | 本轮校园重建的可编辑 Blender 源文件和导出脚本 |
+| [References/](References/) | 建模脚本共享的地表三角面和湖岸植物分布 |
 | `Previews/Cinema/` | Unity 实时 4K 截图、Blender 离线 4K 成片与本轮通行测试 |
 | `Previews/Survey/` | 0.11.0 校园总平面、Unity 运行截图、通行测试和模型细节 |
 | `Previews/AudioReal/` | CC0 真实音效接入说明、路线验证日志与截图 |
@@ -63,4 +64,4 @@
 
 脚本先构建到临时目录。构建与启动检查通过后，脚本替换 `Builds/FeicuiCampus/Windows/` 并清理上一份成品。运行游戏时打开该目录里的 `Feicui Campus.exe`，并将它与同目录的运行文件放在一起。构建和启动日志保存在 `FeicuiCampus/Logs/`。
 
-Git 跟踪 Unity 工程、美术源文件、预览图和构建脚本。`Builds/`、Unity 缓存和日志由 `.gitignore` 排除。
+Git 跟踪 Unity 工程、美术源文件、[共享建模数据](References/README.md)、正式预览图和构建脚本。早期版本截图和临时测试图可归档到 `Previews/Archive/`。本地归档、`Temp/`、`Builds/`、Unity 缓存和日志由 `.gitignore` 排除。
